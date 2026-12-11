@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="200" height="200">
+  <defs>
+    <style>
+      @keyframes spin-cw {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-ccw {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { transform: scale(0.96); opacity: 0.7; }
+        50% { transform: scale(1.04); opacity: 1; }
+      }
+      @keyframes drop-float {
+        0%, 100% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-6px) scale(1.03); }
+      }
+      @keyframes wave-ripple {
+        0% { r: 50px; opacity: 0.8; }
+        100% { r: 135px; opacity: 0; }
+      }
+      .orbit-cw { transform-origin: 150px 150px; animation: spin-cw 18s linear infinite; }
+      .orbit-ccw { transform-origin: 150px 150px; animation: spin-ccw 12s linear infinite; }
+      .glow-pulse { transform-origin: 150px 150px; animation: pulse-glow 3.5s ease-in-out infinite; }
+      .drop-anim { transform-origin: 150px 150px; animation: drop-float 4s ease-in-out infinite; }
+      .ripple-1 { transform-origin: 150px 150px; animation: wave-ripple 3s cubic-bezier(0.1, 0.8, 0.3, 1) infinite; }
+      .ripple-2 { transform-origin: 150px 150px; animation: wave-ripple 3s cubic-bezier(0.1, 0.8, 0.3, 1) 1.5s infinite; }
+    </style>
+    <radialGradient id="center-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#050B18" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ring-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="drop-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Glow Backdrop -->
+  <circle cx="150" cy="150" r="140" fill="url(#center-glow)" class="glow-pulse" />
+
+  <!-- Animated Radar Ripples -->
+  <circle cx="150" cy="150" r="60" fill="none" stroke="#00E5FF" stroke-width="1.5" class="ripple-1" />
+  <circle cx="150" cy="150" r="60" fill="none" stroke="#818CF8" stroke-width="1.5" class="ripple-2" />
+
+  <!-- Outer Glass Orb -->
+  <circle cx="150" cy="150" r="125" fill="#081020" fill-opacity="0.9" stroke="url(#ring-grad-1)" stroke-width="2" />
+
+  <!-- Orbiting Outer Ring with Nodes -->
+  <g class="orbit-cw">
+    <circle cx="150" cy="150" r="110" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="8, 16" stroke-opacity="0.6" />
+    <circle cx="150" cy="40" r="5" fill="#00E5FF" />
+    <circle cx="260" cy="150" r="4" fill="#C084FC" />
+    <circle cx="150" cy="260" r="5" fill="#22C55E" />
+    <circle cx="40" cy="150" r="4" fill="#F59E0B" />
+  </g>
+
+  <!-- Reverse Orbiting Inner Ring -->
+  <g class="orbit-ccw">
+    <circle cx="150" cy="150" r="85" fill="none" stroke="#A855F7" stroke-width="1.2" stroke-dasharray="14, 20" stroke-opacity="0.7" />
+    <circle cx="150" cy="65" r="4" fill="#38BDF8" />
+    <circle cx="235" cy="150" r="3.5" fill="#4ADE80" />
+    <circle cx="150" cy="235" r="4" fill="#F472B6" />
+    <circle cx="65" cy="150" r="3.5" fill="#38BDF8" />
+  </g>
+
+  <!-- Center Water Droplet & Ground Layer Graphic -->
+  <g class="drop-anim">
+    <!-- Center Core Shield -->
+    <circle cx="150" cy="150" r="55" fill="#0E1B33" stroke="#00E5FF" stroke-width="2" stroke-opacity="0.8" />
+    
+    <!-- Water Drop -->
+    <path d="M 150 110 C 150 110 128 140 128 156 C 128 168.1 137.9 178 150 178 C 162.1 178 172 168.1 172 156 C 172 140 150 110 150 110 Z" fill="url(#drop-grad)" />
+    
+    <!-- Aquifer Wave Strata -->
+    <path d="M 132 156 Q 141 150 150 156 T 168 156" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+    <path d="M 135 164 Q 142 160 150 164 T 165 164" fill="none" stroke="#A7F3D0" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+  </g>
+</svg>

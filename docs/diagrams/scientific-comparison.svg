@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="100%" height="460">
+  <defs>
+    <style>
+      @keyframes glow-column {
+        0%, 100% { stroke-opacity: 0.6; filter: drop-shadow(0 0 6px rgba(34, 197, 94, 0.4)); }
+        50% { stroke-opacity: 1; filter: drop-shadow(0 0 16px rgba(34, 197, 94, 0.8)); }
+      }
+      .anim-higdss-col {
+        animation: glow-column 3s ease-in-out infinite;
+      }
+    </style>
+    <linearGradient id="comp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F1E" />
+      <stop offset="100%" stop-color="#030611" />
+    </linearGradient>
+    <pattern id="comp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.03)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="460" rx="16" fill="url(#comp-bg)" stroke="rgba(56, 189, 248, 0.25)" stroke-width="1.3" />
+  <rect width="1000" height="460" rx="16" fill="url(#comp-grid)" />
+
+  <text x="45" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.5">CAPABILITY MATRIX • HIGDSS VS TRADITIONAL WORKFLOWS</text>
+  <text x="45" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Every tool does analysis. HIGDSS unifies the whole scientific ecosystem.</text>
+
+  <!-- Table Header -->
+  <g transform="translate(45, 95)">
+    <text x="15" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#94A3B8">CAPABILITY</text>
+    
+    <!-- HIGDSS Highlight Column Header (Animated Glowing Box) -->
+    <rect x="260" y="0" width="180" height="340" rx="12" fill="rgba(34, 197, 94, 0.08)" stroke="#22C55E" stroke-width="1.8" class="anim-higdss-col" />
+    <text x="350" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#4ADE80" text-anchor="middle">🌊 HIGDSS</text>
+
+    <text x="520" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#94A3B8" text-anchor="middle">Manual GIS</text>
+    <text x="670" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#94A3B8" text-anchor="middle">Isolated Modeler</text>
+    <text x="830" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#94A3B8" text-anchor="middle">Static Piezometer Logs</text>
+  </g>
+
+  <!-- Rows -->
+  <g transform="translate(45, 145)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Satellite Remote Sensing (Landsat/Sentinel)</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ Automated GEE Ingestion</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Manual Download</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+  </g>
+
+  <g transform="translate(45, 181)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">IoT Edge &amp; Field Telemetry (4-20mA/RS485)</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ Real-time 24/7 Polling</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Monthly Manual Logs</text>
+  </g>
+
+  <g transform="translate(45, 217)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Data Gap Filling &amp; Automated QC</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ Spline + MissForest Engine</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Manual Interpolation</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ Unhandled</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ Gaps Remain</text>
+  </g>
+
+  <g transform="translate(45, 253)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">AI / ML Multi-Horizon Forecasting</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ XGBoost / LSTM / QRF</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Single Script</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+  </g>
+
+  <g transform="translate(45, 289)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Hydrological Digital Twin (3D Basin)</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ Dynamic Scenario Sim</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ Static Maps</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+  </g>
+
+  <g transform="translate(45, 325)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Automated Policy Report Generation</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ One-Click PDF/HTML</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Manual Drafting</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Raw Data Dumps</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Paper Records</text>
+  </g>
+
+  <g transform="translate(45, 361)">
+    <line x1="0" y1="28" x2="910" y2="28" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <text x="15" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Physics Constraints (Darcy &amp; Water Balance)</text>
+    <text x="350" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ADE80" text-anchor="middle">✅ Integrated Governing Laws</text>
+    <text x="520" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Offline Formulas</text>
+    <text x="670" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">⚠️ Standalone Model</text>
+    <text x="830" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">❌ None</text>
+  </g>
+</svg>

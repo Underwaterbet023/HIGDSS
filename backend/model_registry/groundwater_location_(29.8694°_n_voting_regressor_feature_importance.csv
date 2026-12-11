@@ -1,0 +1,12 @@
+Feature,Importance
+groundwater_level_lag_2,0.84974
+rainfall,0.06075
+recharge,0.0511
+groundwater_level_lag_1,0.03244
+solar_radiation,0.00357
+ndvi,0.00215
+temperature,0.00022
+groundwater_level_lag_7,2e-05
+humidity,0.0
+soil_moisture,0.0
+wind_speed,0.0

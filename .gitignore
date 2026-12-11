@@ -1,0 +1,35 @@
+# Google Earth Engine Service Account Keys
+higdss-*.json
+.google_earth_engine_key.json
+backend/.google_earth_engine_key.json
+backend/higdss-*.json
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Dependencies & Build
+node_modules/
+.next/
+out/
+build/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+catboost_info/
+
+# Local runtime databases
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+*.sqlite
+*.sqlite3
+
+# Temporary OS / Office Files
+~$*
+.DS_Store
+Thumbs.db

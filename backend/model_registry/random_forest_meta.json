@@ -1,0 +1,51 @@
+{
+  "model_name": "Random Forest",
+  "trained_at": "2026-06-26T19:10:27.746591",
+  "features": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi",
+    "recharge",
+    "aquifer_health",
+    "latitude",
+    "longitude",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "season",
+    "rain_soil_interaction",
+    "temp_humidity_ratio",
+    "aridity_index"
+  ],
+  "total_records": 1080,
+  "train_size": 864,
+  "test_size": 216,
+  "metrics": {
+    "r2": 0.9963,
+    "rmse": 0.1815,
+    "mae": 0.1198,
+    "mape": 0.93,
+    "nse": 0.9963,
+    "train_r2": 0.9986
+  },
+  "feature_importance": {
+    "elevation": 30.78,
+    "latitude": 23.67,
+    "longitude": 18.15,
+    "month_sin": 4.82,
+    "month_cos": 4.74,
+    "season": 4.38,
+    "ndvi": 3.54,
+    "temperature": 2.14,
+    "soil_moisture": 1.5,
+    "recharge": 1.36,
+    "aridity_index": 0.99,
+    "temp_humidity_ratio": 0.91,
+    "aquifer_health": 0.83,
+    "humidity": 0.76,
+    "rain_soil_interaction": 0.73,
+    "rainfall": 0.72
+  }
+}

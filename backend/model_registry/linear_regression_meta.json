@@ -1,0 +1,51 @@
+{
+  "model_name": "Linear Regression",
+  "trained_at": "2026-06-23T05:16:46.053314",
+  "features": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi",
+    "recharge",
+    "aquifer_health",
+    "latitude",
+    "longitude",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "season",
+    "rain_soil_interaction",
+    "temp_humidity_ratio",
+    "aridity_index"
+  ],
+  "total_records": 1080,
+  "train_size": 864,
+  "test_size": 216,
+  "metrics": {
+    "r2": 0.1044,
+    "rmse": 2.8179,
+    "mae": 2.3593,
+    "mape": 18.56,
+    "nse": 0.1044,
+    "train_r2": 0.2189
+  },
+  "feature_importance": {
+    "aridity_index": 27.05,
+    "rainfall": 26.99,
+    "longitude": 5.83,
+    "month_sin": 5.83,
+    "recharge": 5.33,
+    "humidity": 4.26,
+    "month_cos": 4.0,
+    "ndvi": 3.71,
+    "season": 3.57,
+    "elevation": 3.5,
+    "temperature": 3.24,
+    "temp_humidity_ratio": 2.75,
+    "soil_moisture": 2.49,
+    "rain_soil_interaction": 0.73,
+    "latitude": 0.71,
+    "aquifer_health": 0.01
+  }
+}

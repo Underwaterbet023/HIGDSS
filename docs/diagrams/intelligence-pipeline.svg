@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="100%" height="440">
+  <defs>
+    <style>
+      @keyframes dash-flow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes particle-travel-1 {
+        0% { transform: translateX(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(205px); opacity: 0; }
+      }
+      @keyframes pulse-step {
+        0%, 100% { filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.4)); }
+        50% { filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.9)); }
+      }
+      @keyframes pulse-decision {
+        0%, 100% { filter: drop-shadow(0 0 6px rgba(34, 197, 94, 0.4)); }
+        50% { filter: drop-shadow(0 0 18px rgba(34, 197, 94, 0.9)); }
+      }
+      .flow-path {
+        stroke-dasharray: 6, 6;
+        animation: dash-flow 1.2s linear infinite;
+      }
+      .step-glow {
+        animation: pulse-step 3s ease-in-out infinite;
+      }
+      .decision-glow {
+        animation: pulse-decision 2.5s ease-in-out infinite;
+      }
+    </style>
+    <linearGradient id="pipe-bg-anim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1C" />
+      <stop offset="100%" stop-color="#020612" />
+    </linearGradient>
+    <pattern id="pipe-grid-anim" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(56, 189, 248, 0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="440" rx="16" fill="url(#pipe-bg-anim)" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1.3" />
+  <rect width="1000" height="440" rx="16" fill="url(#pipe-grid-anim)" />
+
+  <text x="45" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.5">LIVE HYDROLOGICAL INTELLIGENCE PIPELINE • FLOWING DATA NETWORK</text>
+
+  <!-- Step 1: Ingestion -->
+  <g transform="translate(45, 70)" class="step-glow">
+    <rect width="160" height="115" rx="12" fill="#0E1A30" stroke="#38BDF8" stroke-width="1.4" />
+    <circle cx="25" cy="25" r="10" fill="#0284C7" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">INGESTION</text>
+    <text x="15" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• Satellite (GEE / NASA)</text>
+    <text x="15" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• Meteo (ERA5 / IMD)</text>
+    <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• IoT Edge (4-20mA)</text>
+  </g>
+
+  <!-- Flow Connector 1 -->
+  <path d="M 205 125 L 250 125" stroke="#38BDF8" stroke-width="2.5" class="flow-path" />
+
+  <!-- Step 2: Data QC & Validation -->
+  <g transform="translate(250, 70)">
+    <rect width="160" height="115" rx="12" fill="#0E1A30" stroke="#818CF8" stroke-width="1.4" />
+    <circle cx="25" cy="25" r="10" fill="#4F46E5" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">FUSION &amp; QC</text>
+    <text x="15" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• Hampel Outlier Filter</text>
+    <text x="15" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• MissForest Imputer</text>
+    <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• Spatio-Temporal Sync</text>
+  </g>
+
+  <!-- Flow Connector 2 -->
+  <path d="M 410 125 L 455 125" stroke="#818CF8" stroke-width="2.5" class="flow-path" />
+
+  <!-- Step 3: Feature Store -->
+  <g transform="translate(455, 70)">
+    <rect width="160" height="115" rx="12" fill="#0E1A30" stroke="#C084FC" stroke-width="1.4" />
+    <circle cx="25" cy="25" r="10" fill="#9333EA" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">FEATURE ENG</text>
+    <text x="15" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• SPI / SPEI Drought Index</text>
+    <text x="15" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• Antecedent Lag Window</text>
+    <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• NDVI / NDWI Indices</text>
+  </g>
+
+  <!-- Flow Connector 3 -->
+  <path d="M 615 125 L 660 125" stroke="#C084FC" stroke-width="2.5" class="flow-path" />
+
+  <!-- Step 4: AI & Modeling Engine -->
+  <g transform="translate(660, 70)" class="step-glow">
+    <rect width="160" height="115" rx="12" fill="#0E1A30" stroke="#FB923C" stroke-width="1.4" />
+    <circle cx="25" cy="25" r="10" fill="#EA580C" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">AI MODELS</text>
+    <text x="15" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• XGBoost (0.9994 R²)</text>
+    <text x="15" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• LSTM-GRU Hybrid</text>
+    <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">• QRF P10/P90 Bounds</text>
+  </g>
+
+  <!-- Animated Looping Connector down to row 2 -->
+  <path d="M 740 185 L 740 240 L 125 240 L 125 280" stroke="#FB923C" stroke-width="2.5" class="flow-path" fill="none"/>
+
+  <!-- Step 5: GIS & Digital Twin Simulation -->
+  <g transform="translate(45, 280)">
+    <rect width="420" height="110" rx="12" fill="#0E1A30" stroke="#EC4899" stroke-width="1.4" />
+    <circle cx="25" cy="25" r="10" fill="#DB2777" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">HYDROLOGICAL DIGITAL TWIN &amp; GIS INTERPOLATION</text>
+    <text x="20" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94A3B8">• 3D Dynamic Catchment Terrain Visualization &amp; HydroBASINS Zonal Stats</text>
+    <text x="20" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94A3B8">• Managed Aquifer Recharge (MAR) Infiltration Site Suitability</text>
+  </g>
+
+  <!-- Flow Connector 5 -->
+  <path d="M 465 335 L 530 335" stroke="#EC4899" stroke-width="2.5" class="flow-path" />
+
+  <!-- Step 6: Decision Support & Actionable Reports -->
+  <g transform="translate(530, 280)" class="decision-glow">
+    <rect width="425" height="110" rx="12" fill="#0E1A30" stroke="#22C55E" stroke-width="1.6" />
+    <circle cx="25" cy="25" r="10" fill="#16A34A" />
+    <text x="25" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">DECISION SUPPORT &amp; AUTOMATED ACTION</text>
+    <text x="20" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#4ADE80">• Aquifer Health Index (AHI) Early-Warning Alerting</text>
+    <text x="20" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#4ADE80">• Automated Executive PDF Reports for Watershed Authorities</text>
+  </g>
+</svg>

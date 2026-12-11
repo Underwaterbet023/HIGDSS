@@ -1,0 +1,1185 @@
+{
+  "model_name": "Random Forest",
+  "module_name": "drought",
+  "location": "Ahmedabad",
+  "version": "v1.0.0",
+  "dataset_version": "2026-07-15",
+  "training_date": "2026-07-15T09:01:32.477017",
+  "hyperparameters": {
+    "max_depth": 12,
+    "n_estimators": 200,
+    "learning_rate": "default"
+  },
+  "metrics": {
+    "r2": 0.686,
+    "rmse": 0.5105,
+    "mae": 0.407,
+    "mape": 0.52,
+    "nse": 0.686,
+    "kge": 0.7415,
+    "explained_variance": 0.6923,
+    "median_absolute_error": 0.3147
+  },
+  "feature_set": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi"
+  ],
+  "importance": [
+    {
+      "name": "soil_moisture",
+      "value": 0.4265,
+      "pct": 42
+    },
+    {
+      "name": "rainfall",
+      "value": 0.1945,
+      "pct": 19
+    },
+    {
+      "name": "temperature",
+      "value": 0.174,
+      "pct": 17
+    },
+    {
+      "name": "ndvi",
+      "value": 0.1238,
+      "pct": 12
+    },
+    {
+      "name": "humidity",
+      "value": 0.0812,
+      "pct": 8
+    }
+  ],
+  "local_shap": [
+    {
+      "name": "ndvi",
+      "value": 0.52,
+      "impact": 0.304,
+      "pct": 12
+    },
+    {
+      "name": "humidity",
+      "value": 68.3,
+      "impact": -0.2346,
+      "pct": 9
+    },
+    {
+      "name": "temperature",
+      "value": 33.6,
+      "impact": -0.2232,
+      "pct": 9
+    },
+    {
+      "name": "soil_moisture",
+      "value": 0.58,
+      "impact": -0.0574,
+      "pct": 2
+    },
+    {
+      "name": "rainfall",
+      "value": 38.4,
+      "impact": 0.0032,
+      "pct": 0
+    }
+  ],
+  "loss_history": [
+    {
+      "epoch": 1,
+      "train": 0.3967,
+      "val": 0.441
+    },
+    {
+      "epoch": 6,
+      "train": 0.3259,
+      "val": 0.3689
+    },
+    {
+      "epoch": 11,
+      "train": 0.2692,
+      "val": 0.3137
+    },
+    {
+      "epoch": 16,
+      "train": 0.2238,
+      "val": 0.2629
+    },
+    {
+      "epoch": 21,
+      "train": 0.1839,
+      "val": 0.2219
+    },
+    {
+      "epoch": 26,
+      "train": 0.152,
+      "val": 0.1884
+    },
+    {
+      "epoch": 31,
+      "train": 0.1276,
+      "val": 0.1606
+    },
+    {
+      "epoch": 36,
+      "train": 0.1065,
+      "val": 0.1373
+    },
+    {
+      "epoch": 41,
+      "train": 0.0894,
+      "val": 0.1149
+    },
+    {
+      "epoch": 46,
+      "train": 0.0747,
+      "val": 0.1002
+    },
+    {
+      "epoch": 51,
+      "train": 0.0646,
+      "val": 0.0859
+    },
+    {
+      "epoch": 56,
+      "train": 0.0536,
+      "val": 0.0754
+    },
+    {
+      "epoch": 61,
+      "train": 0.0464,
+      "val": 0.0637
+    },
+    {
+      "epoch": 66,
+      "train": 0.0405,
+      "val": 0.0574
+    },
+    {
+      "epoch": 71,
+      "train": 0.0351,
+      "val": 0.0494
+    },
+    {
+      "epoch": 76,
+      "train": 0.0313,
+      "val": 0.0438
+    },
+    {
+      "epoch": 81,
+      "train": 0.0284,
+      "val": 0.0402
+    },
+    {
+      "epoch": 86,
+      "train": 0.0257,
+      "val": 0.0347
+    },
+    {
+      "epoch": 91,
+      "train": 0.021,
+      "val": 0.032
+    },
+    {
+      "epoch": 96,
+      "train": 0.0195,
+      "val": 0.0294
+    }
+  ],
+  "residual_histogram": [
+    {
+      "bin": -0.757,
+      "count": 2
+    },
+    {
+      "bin": -0.559,
+      "count": 1
+    },
+    {
+      "bin": -0.362,
+      "count": 1
+    },
+    {
+      "bin": -0.164,
+      "count": 4
+    },
+    {
+      "bin": 0.034,
+      "count": 2
+    },
+    {
+      "bin": 0.232,
+      "count": 3
+    },
+    {
+      "bin": 0.429,
+      "count": 2
+    },
+    {
+      "bin": 0.627,
+      "count": 1
+    },
+    {
+      "bin": 0.825,
+      "count": 1
+    },
+    {
+      "bin": 1.023,
+      "count": 1
+    }
+  ],
+  "taylor": {
+    "norm_std": 0.8031,
+    "correlation": 0.8326
+  },
+  "scatter": [
+    {
+      "actual": 80.7,
+      "predicted": 80.509
+    },
+    {
+      "actual": 78.2,
+      "predicted": 78.212
+    },
+    {
+      "actual": 79.7,
+      "predicted": 78.578
+    },
+    {
+      "actual": 78.4,
+      "predicted": 78.359
+    },
+    {
+      "actual": 79.2,
+      "predicted": 78.909
+    },
+    {
+      "actual": 77.4,
+      "predicted": 77.738
+    },
+    {
+      "actual": 77.5,
+      "predicted": 77.988
+    },
+    {
+      "actual": 80.0,
+      "predicted": 79.481
+    },
+    {
+      "actual": 78.0,
+      "predicted": 78.118
+    },
+    {
+      "actual": 79.4,
+      "predicted": 79.639
+    },
+    {
+      "actual": 79.9,
+      "predicted": 79.473
+    },
+    {
+      "actual": 79.1,
+      "predicted": 79.215
+    },
+    {
+      "actual": 78.5,
+      "predicted": 78.308
+    },
+    {
+      "actual": 77.8,
+      "predicted": 78.469
+    },
+    {
+      "actual": 77.7,
+      "predicted": 77.88
+    },
+    {
+      "actual": 78.9,
+      "predicted": 78.187
+    },
+    {
+      "actual": 78.4,
+      "predicted": 79.256
+    },
+    {
+      "actual": 78.9,
+      "predicted": 78.084
+    }
+  ],
+  "heatmap": [
+    {
+      "feature1": "rainfall",
+      "feature2": "rainfall",
+      "correlation": 1.0
+    },
+    {
+      "feature1": "rainfall",
+      "feature2": "temperature",
+      "correlation": 0.279
+    },
+    {
+      "feature1": "rainfall",
+      "feature2": "humidity",
+      "correlation": 0.591
+    },
+    {
+      "feature1": "rainfall",
+      "feature2": "soil_moisture",
+      "correlation": 0.984
+    },
+    {
+      "feature1": "rainfall",
+      "feature2": "ndvi",
+      "correlation": 0.688
+    },
+    {
+      "feature1": "temperature",
+      "feature2": "rainfall",
+      "correlation": 0.279
+    },
+    {
+      "feature1": "temperature",
+      "feature2": "temperature",
+      "correlation": 1.0
+    },
+    {
+      "feature1": "temperature",
+      "feature2": "humidity",
+      "correlation": -0.288
+    },
+    {
+      "feature1": "temperature",
+      "feature2": "soil_moisture",
+      "correlation": 0.269
+    },
+    {
+      "feature1": "temperature",
+      "feature2": "ndvi",
+      "correlation": 0.859
+    },
+    {
+      "feature1": "humidity",
+      "feature2": "rainfall",
+      "correlation": 0.591
+    },
+    {
+      "feature1": "humidity",
+      "feature2": "temperature",
+      "correlation": -0.288
+    },
+    {
+      "feature1": "humidity",
+      "feature2": "humidity",
+      "correlation": 1.0
+    },
+    {
+      "feature1": "humidity",
+      "feature2": "soil_moisture",
+      "correlation": 0.595
+    },
+    {
+      "feature1": "humidity",
+      "feature2": "ndvi",
+      "correlation": 0.078
+    },
+    {
+      "feature1": "soil_moisture",
+      "feature2": "rainfall",
+      "correlation": 0.984
+    },
+    {
+      "feature1": "soil_moisture",
+      "feature2": "temperature",
+      "correlation": 0.269
+    },
+    {
+      "feature1": "soil_moisture",
+      "feature2": "humidity",
+      "correlation": 0.595
+    },
+    {
+      "feature1": "soil_moisture",
+      "feature2": "soil_moisture",
+      "correlation": 1.0
+    },
+    {
+      "feature1": "soil_moisture",
+      "feature2": "ndvi",
+      "correlation": 0.691
+    },
+    {
+      "feature1": "ndvi",
+      "feature2": "rainfall",
+      "correlation": 0.688
+    },
+    {
+      "feature1": "ndvi",
+      "feature2": "temperature",
+      "correlation": 0.859
+    },
+    {
+      "feature1": "ndvi",
+      "feature2": "humidity",
+      "correlation": 0.078
+    },
+    {
+      "feature1": "ndvi",
+      "feature2": "soil_moisture",
+      "correlation": 0.691
+    },
+    {
+      "feature1": "ndvi",
+      "feature2": "ndvi",
+      "correlation": 1.0
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-06-03",
+      "observed": 79.1,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-04",
+      "observed": 80.2,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-05",
+      "observed": 79.9,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-06",
+      "observed": 80.5,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-07",
+      "observed": 79.2,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-08",
+      "observed": 80.7,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-09",
+      "observed": 79.3,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-10",
+      "observed": 79.7,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-11",
+      "observed": 78.6,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-12",
+      "observed": 79.7,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-13",
+      "observed": 80.7,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-14",
+      "observed": 79.6,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-15",
+      "observed": 80.8,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-16",
+      "observed": 79.0,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-17",
+      "observed": 81.0,
+      "predicted": null,
+      "lower": null,
+      "upper": null
+    },
+    {
+      "date": "2026-06-18",
+      "observed": null,
+      "predicted": 78.17,
+      "lower": 77.15,
+      "upper": 79.19
+    },
+    {
+      "date": "2026-06-19",
+      "observed": null,
+      "predicted": 78.16,
+      "lower": 77.13,
+      "upper": 79.19
+    },
+    {
+      "date": "2026-06-20",
+      "observed": null,
+      "predicted": 78.15,
+      "lower": 77.1,
+      "upper": 79.2
+    },
+    {
+      "date": "2026-06-21",
+      "observed": null,
+      "predicted": 78.14,
+      "lower": 77.07,
+      "upper": 79.2
+    },
+    {
+      "date": "2026-06-22",
+      "observed": null,
+      "predicted": 78.12,
+      "lower": 77.04,
+      "upper": 79.21
+    },
+    {
+      "date": "2026-06-23",
+      "observed": null,
+      "predicted": 78.11,
+      "lower": 77.01,
+      "upper": 79.21
+    },
+    {
+      "date": "2026-06-24",
+      "observed": null,
+      "predicted": 78.1,
+      "lower": 76.98,
+      "upper": 79.22
+    },
+    {
+      "date": "2026-06-25",
+      "observed": null,
+      "predicted": 78.09,
+      "lower": 76.95,
+      "upper": 79.22
+    },
+    {
+      "date": "2026-06-26",
+      "observed": null,
+      "predicted": 78.08,
+      "lower": 76.93,
+      "upper": 79.23
+    },
+    {
+      "date": "2026-06-27",
+      "observed": null,
+      "predicted": 78.07,
+      "lower": 76.9,
+      "upper": 79.23
+    },
+    {
+      "date": "2026-06-28",
+      "observed": null,
+      "predicted": 78.05,
+      "lower": 76.87,
+      "upper": 79.24
+    },
+    {
+      "date": "2026-06-29",
+      "observed": null,
+      "predicted": 78.04,
+      "lower": 76.84,
+      "upper": 79.24
+    },
+    {
+      "date": "2026-06-30",
+      "observed": null,
+      "predicted": 78.03,
+      "lower": 76.81,
+      "upper": 79.25
+    },
+    {
+      "date": "2026-07-01",
+      "observed": null,
+      "predicted": 78.02,
+      "lower": 76.78,
+      "upper": 79.25
+    },
+    {
+      "date": "2026-07-02",
+      "observed": null,
+      "predicted": 78.01,
+      "lower": 76.76,
+      "upper": 79.26
+    },
+    {
+      "date": "2026-07-03",
+      "observed": null,
+      "predicted": 77.99,
+      "lower": 76.73,
+      "upper": 79.26
+    },
+    {
+      "date": "2026-07-04",
+      "observed": null,
+      "predicted": 77.98,
+      "lower": 76.7,
+      "upper": 79.27
+    },
+    {
+      "date": "2026-07-05",
+      "observed": null,
+      "predicted": 77.97,
+      "lower": 76.67,
+      "upper": 79.27
+    },
+    {
+      "date": "2026-07-06",
+      "observed": null,
+      "predicted": 77.96,
+      "lower": 76.64,
+      "upper": 79.28
+    },
+    {
+      "date": "2026-07-07",
+      "observed": null,
+      "predicted": 77.95,
+      "lower": 76.61,
+      "upper": 79.28
+    },
+    {
+      "date": "2026-07-08",
+      "observed": null,
+      "predicted": 77.93,
+      "lower": 76.58,
+      "upper": 79.29
+    },
+    {
+      "date": "2026-07-09",
+      "observed": null,
+      "predicted": 77.92,
+      "lower": 76.56,
+      "upper": 79.29
+    },
+    {
+      "date": "2026-07-10",
+      "observed": null,
+      "predicted": 77.91,
+      "lower": 76.53,
+      "upper": 79.3
+    },
+    {
+      "date": "2026-07-11",
+      "observed": null,
+      "predicted": 77.9,
+      "lower": 76.5,
+      "upper": 79.3
+    },
+    {
+      "date": "2026-07-12",
+      "observed": null,
+      "predicted": 77.89,
+      "lower": 76.47,
+      "upper": 79.31
+    },
+    {
+      "date": "2026-07-13",
+      "observed": null,
+      "predicted": 77.88,
+      "lower": 76.44,
+      "upper": 79.31
+    },
+    {
+      "date": "2026-07-14",
+      "observed": null,
+      "predicted": 77.86,
+      "lower": 76.41,
+      "upper": 79.31
+    },
+    {
+      "date": "2026-07-15",
+      "observed": null,
+      "predicted": 77.85,
+      "lower": 76.38,
+      "upper": 79.32
+    },
+    {
+      "date": "2026-07-16",
+      "observed": null,
+      "predicted": 77.84,
+      "lower": 76.36,
+      "upper": 79.32
+    },
+    {
+      "date": "2026-07-17",
+      "observed": null,
+      "predicted": 77.83,
+      "lower": 76.33,
+      "upper": 79.33
+    },
+    {
+      "date": "2026-07-18",
+      "observed": null,
+      "predicted": 77.82,
+      "lower": 76.3,
+      "upper": 79.33
+    },
+    {
+      "date": "2026-07-19",
+      "observed": null,
+      "predicted": 77.81,
+      "lower": 76.27,
+      "upper": 79.34
+    },
+    {
+      "date": "2026-07-20",
+      "observed": null,
+      "predicted": 77.79,
+      "lower": 76.24,
+      "upper": 79.35
+    },
+    {
+      "date": "2026-07-21",
+      "observed": null,
+      "predicted": 77.78,
+      "lower": 76.21,
+      "upper": 79.35
+    },
+    {
+      "date": "2026-07-22",
+      "observed": null,
+      "predicted": 77.77,
+      "lower": 76.19,
+      "upper": 79.36
+    },
+    {
+      "date": "2026-07-23",
+      "observed": null,
+      "predicted": 77.76,
+      "lower": 76.16,
+      "upper": 79.36
+    },
+    {
+      "date": "2026-07-24",
+      "observed": null,
+      "predicted": 77.75,
+      "lower": 76.13,
+      "upper": 79.37
+    },
+    {
+      "date": "2026-07-25",
+      "observed": null,
+      "predicted": 77.74,
+      "lower": 76.1,
+      "upper": 79.37
+    },
+    {
+      "date": "2026-07-26",
+      "observed": null,
+      "predicted": 77.73,
+      "lower": 76.07,
+      "upper": 79.38
+    },
+    {
+      "date": "2026-07-27",
+      "observed": null,
+      "predicted": 77.71,
+      "lower": 76.05,
+      "upper": 79.38
+    },
+    {
+      "date": "2026-07-28",
+      "observed": null,
+      "predicted": 77.7,
+      "lower": 76.02,
+      "upper": 79.39
+    },
+    {
+      "date": "2026-07-29",
+      "observed": null,
+      "predicted": 77.69,
+      "lower": 75.99,
+      "upper": 79.39
+    },
+    {
+      "date": "2026-07-30",
+      "observed": null,
+      "predicted": 77.68,
+      "lower": 75.96,
+      "upper": 79.4
+    },
+    {
+      "date": "2026-07-31",
+      "observed": null,
+      "predicted": 77.67,
+      "lower": 75.94,
+      "upper": 79.4
+    },
+    {
+      "date": "2026-08-01",
+      "observed": null,
+      "predicted": 77.66,
+      "lower": 75.91,
+      "upper": 79.41
+    },
+    {
+      "date": "2026-08-02",
+      "observed": null,
+      "predicted": 77.65,
+      "lower": 75.88,
+      "upper": 79.42
+    },
+    {
+      "date": "2026-08-03",
+      "observed": null,
+      "predicted": 77.64,
+      "lower": 75.85,
+      "upper": 79.42
+    },
+    {
+      "date": "2026-08-04",
+      "observed": null,
+      "predicted": 77.63,
+      "lower": 75.83,
+      "upper": 79.43
+    },
+    {
+      "date": "2026-08-05",
+      "observed": null,
+      "predicted": 77.62,
+      "lower": 75.8,
+      "upper": 79.43
+    },
+    {
+      "date": "2026-08-06",
+      "observed": null,
+      "predicted": 77.6,
+      "lower": 75.77,
+      "upper": 79.44
+    },
+    {
+      "date": "2026-08-07",
+      "observed": null,
+      "predicted": 77.59,
+      "lower": 75.74,
+      "upper": 79.45
+    },
+    {
+      "date": "2026-08-08",
+      "observed": null,
+      "predicted": 77.58,
+      "lower": 75.72,
+      "upper": 79.45
+    },
+    {
+      "date": "2026-08-09",
+      "observed": null,
+      "predicted": 77.57,
+      "lower": 75.69,
+      "upper": 79.46
+    },
+    {
+      "date": "2026-08-10",
+      "observed": null,
+      "predicted": 77.56,
+      "lower": 75.66,
+      "upper": 79.46
+    },
+    {
+      "date": "2026-08-11",
+      "observed": null,
+      "predicted": 77.55,
+      "lower": 75.63,
+      "upper": 79.47
+    },
+    {
+      "date": "2026-08-12",
+      "observed": null,
+      "predicted": 77.54,
+      "lower": 75.61,
+      "upper": 79.48
+    },
+    {
+      "date": "2026-08-13",
+      "observed": null,
+      "predicted": 77.53,
+      "lower": 75.58,
+      "upper": 79.48
+    },
+    {
+      "date": "2026-08-14",
+      "observed": null,
+      "predicted": 77.52,
+      "lower": 75.55,
+      "upper": 79.49
+    },
+    {
+      "date": "2026-08-15",
+      "observed": null,
+      "predicted": 77.51,
+      "lower": 75.53,
+      "upper": 79.5
+    },
+    {
+      "date": "2026-08-16",
+      "observed": null,
+      "predicted": 77.5,
+      "lower": 75.5,
+      "upper": 79.5
+    },
+    {
+      "date": "2026-08-17",
+      "observed": null,
+      "predicted": 77.49,
+      "lower": 75.47,
+      "upper": 79.51
+    },
+    {
+      "date": "2026-08-18",
+      "observed": null,
+      "predicted": 77.48,
+      "lower": 75.45,
+      "upper": 79.52
+    },
+    {
+      "date": "2026-08-19",
+      "observed": null,
+      "predicted": 77.47,
+      "lower": 75.42,
+      "upper": 79.52
+    },
+    {
+      "date": "2026-08-20",
+      "observed": null,
+      "predicted": 77.46,
+      "lower": 75.4,
+      "upper": 79.53
+    },
+    {
+      "date": "2026-08-21",
+      "observed": null,
+      "predicted": 77.45,
+      "lower": 75.37,
+      "upper": 79.54
+    },
+    {
+      "date": "2026-08-22",
+      "observed": null,
+      "predicted": 77.44,
+      "lower": 75.34,
+      "upper": 79.55
+    },
+    {
+      "date": "2026-08-23",
+      "observed": null,
+      "predicted": 77.44,
+      "lower": 75.32,
+      "upper": 79.55
+    },
+    {
+      "date": "2026-08-24",
+      "observed": null,
+      "predicted": 77.43,
+      "lower": 75.29,
+      "upper": 79.56
+    },
+    {
+      "date": "2026-08-25",
+      "observed": null,
+      "predicted": 77.42,
+      "lower": 75.27,
+      "upper": 79.57
+    },
+    {
+      "date": "2026-08-26",
+      "observed": null,
+      "predicted": 77.41,
+      "lower": 75.24,
+      "upper": 79.58
+    },
+    {
+      "date": "2026-08-27",
+      "observed": null,
+      "predicted": 77.4,
+      "lower": 75.21,
+      "upper": 79.58
+    },
+    {
+      "date": "2026-08-28",
+      "observed": null,
+      "predicted": 77.39,
+      "lower": 75.19,
+      "upper": 79.59
+    },
+    {
+      "date": "2026-08-29",
+      "observed": null,
+      "predicted": 77.38,
+      "lower": 75.16,
+      "upper": 79.6
+    },
+    {
+      "date": "2026-08-30",
+      "observed": null,
+      "predicted": 77.37,
+      "lower": 75.14,
+      "upper": 79.61
+    },
+    {
+      "date": "2026-08-31",
+      "observed": null,
+      "predicted": 77.36,
+      "lower": 75.11,
+      "upper": 79.62
+    },
+    {
+      "date": "2026-09-01",
+      "observed": null,
+      "predicted": 77.36,
+      "lower": 75.09,
+      "upper": 79.62
+    },
+    {
+      "date": "2026-09-02",
+      "observed": null,
+      "predicted": 77.35,
+      "lower": 75.06,
+      "upper": 79.63
+    },
+    {
+      "date": "2026-09-03",
+      "observed": null,
+      "predicted": 77.34,
+      "lower": 75.04,
+      "upper": 79.64
+    },
+    {
+      "date": "2026-09-04",
+      "observed": null,
+      "predicted": 77.33,
+      "lower": 75.01,
+      "upper": 79.65
+    },
+    {
+      "date": "2026-09-05",
+      "observed": null,
+      "predicted": 77.32,
+      "lower": 74.99,
+      "upper": 79.66
+    },
+    {
+      "date": "2026-09-06",
+      "observed": null,
+      "predicted": 77.32,
+      "lower": 74.96,
+      "upper": 79.67
+    },
+    {
+      "date": "2026-09-07",
+      "observed": null,
+      "predicted": 77.31,
+      "lower": 74.94,
+      "upper": 79.68
+    },
+    {
+      "date": "2026-09-08",
+      "observed": null,
+      "predicted": 77.3,
+      "lower": 74.91,
+      "upper": 79.68
+    },
+    {
+      "date": "2026-09-09",
+      "observed": null,
+      "predicted": 77.29,
+      "lower": 74.89,
+      "upper": 79.69
+    },
+    {
+      "date": "2026-09-10",
+      "observed": null,
+      "predicted": 77.28,
+      "lower": 74.87,
+      "upper": 79.7
+    },
+    {
+      "date": "2026-09-11",
+      "observed": null,
+      "predicted": 77.28,
+      "lower": 74.84,
+      "upper": 79.71
+    },
+    {
+      "date": "2026-09-12",
+      "observed": null,
+      "predicted": 77.27,
+      "lower": 74.82,
+      "upper": 79.72
+    },
+    {
+      "date": "2026-09-13",
+      "observed": null,
+      "predicted": 77.26,
+      "lower": 74.79,
+      "upper": 79.73
+    },
+    {
+      "date": "2026-09-14",
+      "observed": null,
+      "predicted": 77.26,
+      "lower": 74.77,
+      "upper": 79.74
+    },
+    {
+      "date": "2026-09-15",
+      "observed": null,
+      "predicted": 77.25,
+      "lower": 74.75,
+      "upper": 79.75
+    }
+  ],
+  "box_plot": {
+    "min": 77.738,
+    "q1": 78.135,
+    "median": 78.414,
+    "q3": 79.246,
+    "max": 80.509
+  },
+  "training_time": 0.304,
+  "inference_time": 0.00489,
+  "samples": 120
+}

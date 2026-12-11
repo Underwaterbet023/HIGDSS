@@ -1,0 +1,51 @@
+{
+  "model_name": "Hybrid LSTM-GRU",
+  "trained_at": "2026-06-23T05:16:48.323367",
+  "features": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi",
+    "recharge",
+    "aquifer_health",
+    "latitude",
+    "longitude",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "season",
+    "rain_soil_interaction",
+    "temp_humidity_ratio",
+    "aridity_index"
+  ],
+  "total_records": 1080,
+  "train_size": 864,
+  "test_size": 216,
+  "metrics": {
+    "r2": 0.9986,
+    "rmse": 0.1109,
+    "mae": 0.0756,
+    "mape": 0.56,
+    "nse": 0.9986,
+    "train_r2": 0.9995
+  },
+  "feature_importance": {
+    "rainfall": 6.25,
+    "temperature": 6.25,
+    "humidity": 6.25,
+    "soil_moisture": 6.25,
+    "ndvi": 6.25,
+    "recharge": 6.25,
+    "aquifer_health": 6.25,
+    "latitude": 6.25,
+    "longitude": 6.25,
+    "elevation": 6.25,
+    "month_sin": 6.25,
+    "month_cos": 6.25,
+    "season": 6.25,
+    "rain_soil_interaction": 6.25,
+    "temp_humidity_ratio": 6.25,
+    "aridity_index": 6.25
+  }
+}

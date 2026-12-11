@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="100%" height="490">
+  <defs>
+    <style>
+      @keyframes dash-tier {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-tier-1 {
+        0%, 100% { border-color: rgba(56, 189, 248, 0.4); }
+        50% { filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.8)); }
+      }
+      .anim-tier-flow {
+        stroke-dasharray: 6, 6;
+        animation: dash-tier 1.2s linear infinite;
+      }
+    </style>
+    <linearGradient id="cascade-bg-anim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D18" />
+      <stop offset="100%" stop-color="#02050D" />
+    </linearGradient>
+    <pattern id="cascade-grid-anim" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255, 255, 255, 0.04)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="490" rx="16" fill="url(#cascade-bg-anim)" stroke="rgba(56, 189, 248, 0.25)" stroke-width="1.3" />
+  <rect width="1000" height="490" fill="url(#cascade-grid-anim)" />
+
+  <!-- Top Ingestion Source Header -->
+  <g transform="translate(300, 25)">
+    <rect width="400" height="60" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+    <circle cx="30" cy="30" r="10" fill="#38BDF8" opacity="0.3" />
+    <circle cx="30" cy="30" r="5" fill="#38BDF8" />
+    <text x="60" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">HIGDSS Multi-Source Ingestion</text>
+  </g>
+
+  <!-- Flow Connector Lines with Active Streaming -->
+  <path d="M 500 85 L 500 130" stroke="#38BDF8" stroke-width="2.5" class="anim-tier-flow" />
+  <path d="M 500 130 L 140 130 L 140 175" stroke="#38BDF8" stroke-width="2" class="anim-tier-flow" fill="none" />
+  <path d="M 500 130 L 380 130 L 380 175" stroke="#38BDF8" stroke-width="2" class="anim-tier-flow" fill="none" />
+  <path d="M 500 130 L 620 130 L 620 175" stroke="#38BDF8" stroke-width="2" class="anim-tier-flow" fill="none" />
+  <path d="M 500 130 L 860 130 L 860 175" stroke="#38BDF8" stroke-width="2" class="anim-tier-flow" fill="none" />
+
+  <!-- 4 Tier Boxes (OmniRoute Style) -->
+  <!-- Tier 1 -->
+  <g transform="translate(40, 175)">
+    <rect width="200" height="195" rx="14" fill="#0B1324" stroke="rgba(56, 189, 248, 0.5)" stroke-width="1.3" />
+    <rect x="12" y="12" width="176" height="28" rx="6" fill="#0284C7" fill-opacity="0.2" />
+    <text x="22" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="0.5">TIER 1 • SATELLITE</text>
+    <text x="20" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• USGS Landsat 8/9</text>
+    <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• ESA Sentinel-2</text>
+    <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• NASA GRACE Mascons</text>
+    <text x="20" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• MODIS LST Thermal</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">● Cloud GEE API (30m)</text>
+  </g>
+
+  <!-- Tier 2 -->
+  <g transform="translate(280, 175)">
+    <rect width="200" height="195" rx="14" fill="#0B1324" stroke="rgba(168, 85, 247, 0.5)" stroke-width="1.3" />
+    <rect x="12" y="12" width="176" height="28" rx="6" fill="#7C3AED" fill-opacity="0.2" />
+    <text x="22" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#C084FC" letter-spacing="0.5">TIER 2 • METEO &amp; CLIMATE</text>
+    <text x="20" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• ERA5-Land Reanalysis</text>
+    <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• IMD High-Res Grid</text>
+    <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• NASA POWER API</text>
+    <text x="20" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Penman-Monteith ET</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#C084FC">● Daily Resampled Sync</text>
+  </g>
+
+  <!-- Tier 3 -->
+  <g transform="translate(520, 175)">
+    <rect width="200" height="195" rx="14" fill="#0B1324" stroke="rgba(249, 115, 22, 0.5)" stroke-width="1.3" />
+    <rect x="12" y="12" width="176" height="28" rx="6" fill="#EA580C" fill-opacity="0.2" />
+    <text x="22" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FB923C" letter-spacing="0.5">TIER 3 • IN-SITU &amp; IOT</text>
+    <text x="20" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Borewell Piezometers</text>
+    <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• 4-20mA Pressure Head</text>
+    <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• RS485 Modbus Telemetry</text>
+    <text x="20" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• LoRaWAN / 4G LTE-M</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FB923C">● Real-Time Edge Polling</text>
+  </g>
+
+  <!-- Tier 4 -->
+  <g transform="translate(760, 175)">
+    <rect width="200" height="195" rx="14" fill="#0B1324" stroke="rgba(34, 197, 94, 0.6)" stroke-width="1.6" />
+    <rect x="12" y="12" width="176" height="28" rx="6" fill="#16A34A" fill-opacity="0.25" />
+    <text x="22" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#4ADE80" letter-spacing="0.5">TIER 4 • AI &amp; DECISIONS</text>
+    <text x="20" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Ensemble XGBoost</text>
+    <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Quantile QRF Bounds</text>
+    <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Aquifer Health Index</text>
+    <text x="20" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">• Digital Twin Simulator</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#4ADE80">● Actionable PDF Reports</text>
+  </g>
+
+  <!-- Bottom Synthesis Banner -->
+  <g transform="translate(150, 410)">
+    <rect width="700" height="50" rx="10" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1.2" />
+    <text x="350" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+      ⚡ Automated Fallback &amp; Real-Time Data Gap Imputation via Iterative Spline &amp; MissForest Algorithms
+    </text>
+  </g>
+</svg>

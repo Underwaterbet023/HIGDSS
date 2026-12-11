@@ -1,0 +1,51 @@
+{
+  "model_name": "LightGBM",
+  "trained_at": "2026-06-26T12:12:36.393456",
+  "features": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi",
+    "recharge",
+    "aquifer_health",
+    "latitude",
+    "longitude",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "season",
+    "rain_soil_interaction",
+    "temp_humidity_ratio",
+    "aridity_index"
+  ],
+  "total_records": 1080,
+  "train_size": 864,
+  "test_size": 216,
+  "metrics": {
+    "r2": 0.9931,
+    "rmse": 0.2471,
+    "mae": 0.1642,
+    "mape": 1.2,
+    "nse": 0.9931,
+    "train_r2": 0.9982
+  },
+  "feature_importance": {
+    "longitude": 35.73,
+    "elevation": 34.27,
+    "latitude": 9.81,
+    "month_sin": 6.09,
+    "season": 3.66,
+    "temperature": 3.32,
+    "month_cos": 1.44,
+    "rain_soil_interaction": 1.26,
+    "aridity_index": 1.2,
+    "rainfall": 1.05,
+    "ndvi": 0.7,
+    "temp_humidity_ratio": 0.4,
+    "recharge": 0.36,
+    "soil_moisture": 0.31,
+    "aquifer_health": 0.22,
+    "humidity": 0.17
+  }
+}

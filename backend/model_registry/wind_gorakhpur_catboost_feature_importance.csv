@@ -1,0 +1,5 @@
+Feature,Importance
+temperature,0.77245
+solar_radiation,0.11519
+humidity,0.08033
+rainfall,0.03203

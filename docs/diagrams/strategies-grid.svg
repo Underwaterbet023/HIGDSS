@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="100%" height="620">
+  <defs>
+    <style>
+      @keyframes wave-xgb {
+        0%, 100% { d: path("M 10 35 Q 35 15 65 30 T 115 20 T 160 32"); }
+        50% { d: path("M 10 30 Q 35 38 65 20 T 115 35 T 160 18"); }
+      }
+      @keyframes wave-lstm {
+        0%, 100% { d: path("M 10 38 C 40 10 60 45 90 22 C 120 40 140 15 160 30"); }
+        50% { d: path("M 10 22 C 40 40 60 15 90 35 C 120 18 140 38 160 20"); }
+      }
+      @keyframes wave-rf {
+        0%, 100% { d: path("M 10 32 L 35 22 L 65 35 L 95 18 L 125 28 L 160 20"); }
+        50% { d: path("M 10 24 L 35 35 L 65 20 L 95 32 L 125 18 L 160 30"); }
+      }
+      @keyframes qrf-band {
+        0%, 100% { transform: scaleY(0.85); transform-origin: center; }
+        50% { transform: scaleY(1.25); transform-origin: center; }
+      }
+      @keyframes pinn-pulse {
+        0%, 100% { stroke-dashoffset: 0; opacity: 0.7; }
+        50% { stroke-dashoffset: 20; opacity: 1; }
+      }
+      @keyframes scan-kriging {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(150px); }
+      }
+      @keyframes dot-blink {
+        0%, 100% { opacity: 0.2; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.3); }
+      }
+      @keyframes bar-fill {
+        0%, 100% { width: 45px; }
+        50% { width: 95px; }
+      }
+      .anim-xgb { animation: wave-xgb 3s ease-in-out infinite; }
+      .anim-lstm { animation: wave-lstm 4s ease-in-out infinite; }
+      .anim-rf { animation: wave-rf 3.5s ease-in-out infinite; }
+      .anim-qrf { animation: qrf-band 3s ease-in-out infinite; }
+      .anim-pinn { stroke-dasharray: 4, 4; animation: pinn-pulse 2s linear infinite; }
+      .anim-blink { transform-origin: center; animation: dot-blink 1.8s ease-in-out infinite; }
+      .anim-bar { animation: bar-fill 3s ease-in-out infinite; }
+    </style>
+    <linearGradient id="grid-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E182A" />
+      <stop offset="100%" stop-color="#060C18" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="620" rx="16" fill="#070D1A" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.3" />
+
+  <text x="45" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#C084FC" letter-spacing="1.5">
+    MACHINE LEARNING ENGINE • 10 DEDICATED PREDICTIVE MODEL PIPELINES WITH LIVE ANIMATED GRAPHS
+  </text>
+
+  <!-- 10 CARDS (2 rows of 5) -->
+
+  <!-- Card 1: XGBoost Regressor -->
+  <g transform="translate(35, 60)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#38BDF8" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">XGBoost Regress</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 35 Q 35 15 65 30 T 115 20 T 160 32" fill="none" stroke="#38BDF8" stroke-width="2.5" class="anim-xgb" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#38BDF8" text-anchor="middle">● 0.9994 NSE</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Gradient-boosted hydro t</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">rees</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="60" height="5" rx="2.5" fill="#38BDF8" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#38BDF8">Live Inference Loop</text>
+  </g>
+  <!-- Card 2: Hybrid LSTM-GRU -->
+  <g transform="translate(225, 60)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#C084FC" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#C084FC" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Hybrid LSTM-GRU</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 38 C 40 10 60 45 90 22 C 120 40 140 15 160 30" fill="none" stroke="#C084FC" stroke-width="2.5" class="anim-lstm" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#C084FC" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#C084FC" fill-opacity="0.15" stroke="#C084FC" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#C084FC" text-anchor="middle">● 0.9986 NSE</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Deep seasonal memory seq</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">uence</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="72" height="5" rx="2.5" fill="#C084FC" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#C084FC">Live Inference Loop</text>
+  </g>
+  <!-- Card 3: Random Forest -->
+  <g transform="translate(415, 60)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#34D399" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Random Forest</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 32 L 35 22 L 65 35 L 95 18 L 125 28 L 160 20" fill="none" stroke="#34D399" stroke-width="2.5" class="anim-rf" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#34D399" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#34D399" fill-opacity="0.15" stroke="#34D399" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#34D399" text-anchor="middle">● 0.9963 NSE</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Ensemble multi-tree fore</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">st</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="84" height="5" rx="2.5" fill="#34D399" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#34D399">Live Inference Loop</text>
+  </g>
+  <!-- Card 4: Quantile QRF -->
+  <g transform="translate(605, 60)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#FB923C" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#FB923C" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Quantile QRF</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 25 Q 45 10 85 28 T 160 22" fill="none" stroke="#FB923C" stroke-width="2.5" class="anim-xgb" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#FB923C" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#FB923C" fill-opacity="0.15" stroke="#FB923C" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#FB923C" text-anchor="middle">● P10/P50/P90</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Probabilistic risk bound</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">s</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="96" height="5" rx="2.5" fill="#FB923C" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#FB923C">Live Inference Loop</text>
+  </g>
+  <!-- Card 5: PINN Darcy Physics -->
+  <g transform="translate(795, 60)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#F472B6" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#F472B6" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">PINN Darcy Phys</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 30 L 50 15 L 90 35 L 130 18 L 160 28" fill="none" stroke="#F472B6" stroke-width="2.5" class="anim-pinn" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#F472B6" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#F472B6" fill-opacity="0.15" stroke="#F472B6" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#F472B6" text-anchor="middle">● Mass Balance</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Physics-informed loss ve</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">ctors</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="108" height="5" rx="2.5" fill="#F472B6" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F472B6">Live Inference Loop</text>
+  </g>
+  <!-- Card 6: Spatial Kriging -->
+  <g transform="translate(35, 320)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#60A5FA" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Spatial Kriging</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 28 Q 50 38 90 18 T 160 30" fill="none" stroke="#60A5FA" stroke-width="2.5" class="anim-rf" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#60A5FA" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#60A5FA" fill-opacity="0.15" stroke="#60A5FA" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#60A5FA" text-anchor="middle">● Geostatistics</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Continuous hydraulic sur</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">face</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="120" height="5" rx="2.5" fill="#60A5FA" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#60A5FA">Live Inference Loop</text>
+  </g>
+  <!-- Card 7: LightGBM Booster -->
+  <g transform="translate(225, 320)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#FACC15" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#FACC15" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">LightGBM Booste</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 35 L 45 15 L 80 32 L 120 18 L 160 25" fill="none" stroke="#FACC15" stroke-width="2.5" class="anim-xgb" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#FACC15" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#FACC15" fill-opacity="0.15" stroke="#FACC15" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#FACC15" text-anchor="middle">● 0.9931 NSE</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Fast leaf-wise gradient </text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">tree</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="132" height="5" rx="2.5" fill="#FACC15" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#FACC15">Live Inference Loop</text>
+  </g>
+  <!-- Card 8: CatBoost Regressor -->
+  <g transform="translate(415, 320)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#4ADE80" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#4ADE80" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">CatBoost Regres</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 20 Q 50 40 90 15 T 160 25" fill="none" stroke="#4ADE80" stroke-width="2.5" class="anim-lstm" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#4ADE80" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#4ADE80" fill-opacity="0.15" stroke="#4ADE80" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#4ADE80" text-anchor="middle">● 0.9931 NSE</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Categorical permutation </text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">trees</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="64" height="5" rx="2.5" fill="#4ADE80" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#4ADE80">Live Inference Loop</text>
+  </g>
+  <!-- Card 9: MissForest Imputer -->
+  <g transform="translate(605, 320)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#FB7185" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">MissForest Impu</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 30 L 40 20 L 75 35 L 115 15 L 160 28" fill="none" stroke="#FB7185" stroke-width="2.5" class="anim-rf" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#FB7185" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#FB7185" fill-opacity="0.15" stroke="#FB7185" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#FB7185" text-anchor="middle">● Auto-Gap Fill</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Non-parametric sensor re</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">covery</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="76" height="5" rx="2.5" fill="#FB7185" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#FB7185">Live Inference Loop</text>
+  </g>
+  <!-- Card 10: Digital Twin MAR -->
+  <g transform="translate(795, 320)">
+    <rect width="172" height="240" rx="12" fill="url(#grid-card-bg)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.3" />
+    
+    <!-- Header -->
+    <circle cx="16" cy="18" r="4.5" fill="#00E5FF" />
+    <text x="26" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Digital Twin MA</text>
+    
+    <!-- Mini Live Graph Window -->
+    <g transform="translate(6, 35)">
+      <rect width="160" height="75" rx="8" fill="#070E1A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      
+      <!-- Grid lines -->
+      <line x1="0" y1="25" x2="160" y2="25" stroke="rgba(255,255,255,0.04)" />
+      <line x1="0" y1="50" x2="160" y2="50" stroke="rgba(255,255,255,0.04)" />
+      
+      <!-- Moving Curve -->
+      <path d="M 10 35 Q 50 10 100 35 T 160 20" fill="none" stroke="#00E5FF" stroke-width="2.5" class="anim-lstm" />
+      
+      <!-- Live Indicator Point -->
+      <circle cx="150" cy="25" r="4" fill="#FFFFFF" stroke="#00E5FF" stroke-width="2" class="anim-blink" />
+    </g>
+
+    <!-- Metric Pill -->
+    <rect x="12" y="122" width="148" height="24" rx="6" fill="#00E5FF" fill-opacity="0.15" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1" />
+    <text x="86" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="800" fill="#00E5FF" text-anchor="middle">● Scenario Sim</text>
+
+    <!-- Description -->
+    <text x="12" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">Managed recharge simulat</text>
+    <text x="12" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" fill="#94A3B8">ion</text>
+
+    <!-- Progress Indicator -->
+    <rect x="12" y="200" width="148" height="5" rx="2.5" fill="rgba(255,255,255,0.06)" />
+    <rect x="12" y="200" width="88" height="5" rx="2.5" fill="#00E5FF" class="anim-bar" />
+    <text x="12" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#00E5FF">Live Inference Loop</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56">
+  <defs>
+    <filter id="glow-nav-groundwater" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="glass-nav-groundwater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13203C" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#080E1C" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="border-nav-groundwater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Outer Glow -->
+  <rect x="5" y="5" width="190" height="46" rx="23" fill="#0284C7" opacity="0.22" filter="url(#glow-nav-groundwater)" />
+
+  <!-- Glass Capsule Body -->
+  <rect x="3" y="3" width="194" height="50" rx="25" fill="url(#glass-nav-groundwater)" stroke="url(#border-nav-groundwater)" stroke-width="1.4" />
+
+  <!-- Left Icon Circle Badge -->
+  <circle cx="32" cy="28" r="16" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.2" />
+
+  <g transform="translate(32, 28)">
+          <path d="M 0 -10 C 0 -10 -7 0 -7 4 C -7 8 -3.8 11 0 11 C 3.8 11 7 8 7 4 C 7 0 0 -10 0 -10 Z" fill="#00E5FF" filter="drop-shadow(0 0 4px #00E5FF)"/>
+          <path d="M -2 0 C -4 3 -4 6 -2 8" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+        </g>
+
+  <!-- Label Text -->
+  <text x="114" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.3">
+    Groundwater
+  </text>
+</svg>

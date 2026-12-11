@@ -1,0 +1,1307 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Default Theme: Dark Mode (Mission Control Aesthetic) */
+  --background: #020817;
+  --foreground: #ffffff;
+  
+  --primary: #2563EB;
+  --secondary: #3B82F6;
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --purple: #A855F7;
+  
+  /* Layout variables */
+  --bg-app: radial-gradient(circle at 50% 50%, #041C34 0%, #031525 50%, #020817 100%);
+  --bg-header: rgba(2, 8, 23, 0.2);
+  --bg-sidebar: rgba(2, 8, 23, 0.4);
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-card-hover: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-hover: rgba(255, 255, 255, 0.15);
+  --bg-nav-hover: rgba(255, 255, 255, 0.05);
+  
+  --text-primary: #FFFFFF;
+  --text-secondary: #94A3B8;
+  --text-main: #FFFFFF;
+  --text-muted: #CBD5E1;
+  --text-dark: #94A3B8;
+  
+  --shadow-header: none;
+  --shadow-card: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --shadow-card-hover: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+
+  /* Dynamic Slate Override Variables (Space-separated RGB) */
+  --slate-50: 248 250 252;
+  --slate-100: 241 245 249;
+  --slate-200: 226 232 240;
+  --slate-300: 203 213 225;
+  --slate-400: 148 163 184;
+  --slate-500: 100 116 139;
+  --slate-600: 71 85 105;
+  --slate-700: 51 65 85;
+  --slate-800: 30 41 59;
+  --slate-900: 15 23 42;
+  --slate-950: 2 8 23;
+  
+  --white-color: 255 255 255;
+
+  /* Centralized Digital Twin Design Tokens (Dark Mode) */
+  --dt-bg: #0B1220;
+  --dt-card-bg: #111827;
+  --dt-card-header: #0F172A;
+  --dt-text-primary: #F8FAFC;
+  --dt-text-secondary: #CBD5E1;
+  --dt-icons: #38BDF8;
+  --dt-accent: #06B6D4;
+  --dt-border: rgba(255, 255, 255, 0.08);
+  --dt-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --dt-gauge-track: rgba(255, 255, 255, 0.12);
+  --dt-subbox: rgba(15, 23, 42, 0.7);
+  --dt-button-hover: rgba(255, 255, 255, 0.1);
+
+  /* Centralized Footer Design Tokens (Dark Mode) */
+  --footer-background: #020617;
+  --footer-surface: rgba(255, 255, 255, 0.05);
+  --footer-powered-bg: rgba(3, 7, 18, 0.80);
+  --footer-heading: #FFFFFF;
+  --footer-text: #FFFFFF;
+  --footer-secondary-text: #CBD5E1;
+  --footer-link: #38BDF8;
+  --footer-link-hover: #67E8F9;
+  --footer-border: rgba(255, 255, 255, 0.10);
+  --footer-credit: #CBD5E1;
+  --footer-social: #FFFFFF;
+  --footer-social-hover: #38BDF8;
+  --footer-overlay-opacity: 0.40;
+  --footer-overlay-filter: contrast(1.2) saturate(1.2);
+  --footer-grid-color: rgba(59, 130, 246, 0.03);
+  --footer-radial-glow: radial-gradient(circle at 50% 100%, rgba(59, 130, 246, 0.15) 0%, transparent 75%);
+  --footer-input-bg: #060D1E;
+
+  /* Dynamic Status/Alert/Model Override Variables (Space-separated RGB) */
+  --emerald-400: 52 211 153;
+  --emerald-500: 16 185 129;
+  --emerald-600: 5 150 105;
+  --blue-400: 96 165 250;
+  --blue-500: 59 130 246;
+  --blue-600: 37 99 235;
+  --cyan-400: 34 211 238;
+  --cyan-500: 6 182 212;
+  --amber-400: 251 191 36;
+  --amber-500: 245 158 11;
+  --rose-400: 248 113 113;
+  --rose-500: 239 68 68;
+  --red-600: 220 38 38;
+  --purple-400: 192 132 252;
+  --purple-500: 168 85 247;
+  --purple-600: 147 51 234;
+}
+
+/* Light Theme Override */
+.light, html.light {
+  --background: #F7FAFC;
+  --foreground: #0F172A;
+
+  --primary: #2563EB;
+  --secondary: #3B82F6;
+  --success: #16A34A;
+  --warning: #F59E0B;
+  --danger: #DC2626;
+  --purple: #7C3AED;
+
+  /* Layout variables */
+  --bg-app: #F7FAFC;
+  --bg-header: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FFFFFF;
+  --border-color: #DCE7F3;
+  --border-color-hover: #B9D1EB;
+  --bg-nav-hover: #EAF2FF;
+
+  --text-primary: #0F172A;
+  --text-secondary: #64748B;
+  --text-main: #0F172A;
+  --text-muted: #64748B;
+  --text-dark: #64748B;
+
+  --shadow-header: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  --shadow-card: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --shadow-card-hover: 0 12px 24px rgba(15, 23, 42, 0.12);
+
+  /* Slate Palette Mapping for Light Theme */
+  --slate-950: 2 8 23;       /* #020817 Deep contrast */
+  --slate-900: 15 23 42;     /* #0F172A Dark primary text */
+  --slate-800: 30 41 59;     /* #1E293B Dark sub-headers */
+  --slate-700: 51 65 85;     /* #334155 Dark body text */
+  --slate-600: 71 85 105;    /* #475569 Medium body text */
+  --slate-500: 100 116 139;  /* #64748B Secondary / label text */
+  --slate-400: 148 163 184;  /* #94A3B8 Muted icons / borders */
+  --slate-300: 203 213 225;  /* #CBD5E1 Light border */
+  --slate-200: 226 232 240;  /* #E2E8F0 Soft light border / chip bg */
+  --slate-100: 241 245 249;  /* #F1F5F9 Soft light card / badge bg */
+  --slate-50: 248 250 252;   /* #F8FAFC Ultra-light sub-box background */
+
+  --white-color: 255 255 255; /* Keep white RGB pure for bg-white & layout utilities */
+
+  /* Centralized Digital Twin Design Tokens (Light Mode) */
+  --dt-bg: #F8FAFC;
+  --dt-card-bg: #FFFFFF;
+  --dt-card-header: #F8FAFC;
+  --dt-text-primary: #0F172A;
+  --dt-text-secondary: #475569;
+  --dt-icons: #2563EB;
+  --dt-accent: #0891B2;
+  --dt-border: #E2E8F0;
+  --dt-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  --dt-gauge-track: #E2E8F0;
+  --dt-subbox: #F1F5F9;
+  --dt-button-hover: #E2E8F0;
+
+  /* Centralized Footer Design Tokens (Light Mode) */
+  --footer-background: #F8FAFC;
+  --footer-surface: #FFFFFF;
+  --footer-powered-bg: #F1F5F9;
+  --footer-heading: #0F172A;
+  --footer-text: #334155;
+  --footer-secondary-text: #475569;
+  --footer-link: #2563EB;
+  --footer-link-hover: #1D4ED8;
+  --footer-border: #E2E8F0;
+  --footer-credit: #64748B;
+  --footer-social: #334155;
+  --footer-social-hover: #2563EB;
+  --footer-overlay-opacity: 0.48;
+  --footer-overlay-filter: contrast(1.3) saturate(1.5) brightness(0.85);
+  --footer-grid-color: rgba(37, 99, 235, 0.03);
+  --footer-radial-glow: radial-gradient(circle at 50% 100%, rgba(37, 99, 235, 0.08) 0%, transparent 75%);
+  --footer-input-bg: #FFFFFF;
+
+  /* Light Theme Status Accent overrides for high accessibility contrast */
+  --emerald-400: 22 163 74;  /* #16A34A */
+  --emerald-500: 22 163 74;  /* #16A34A */
+  --emerald-600: 22 163 74;
+  --green-400: 22 163 74;    /* #16A34A */
+  --green-500: 22 163 74;
+  --blue-400: 37 99 235;    /* #2563EB */
+  --blue-500: 59 130 246;   /* #3B82F6 */
+  --blue-600: 37 99 235;
+  --cyan-400: 3 105 161;    /* #0369A1 */
+  --cyan-500: 3 105 161;
+  --amber-400: 180 83 9;    /* #B45309 */
+  --amber-500: 180 83 9;
+  --yellow-400: 180 83 9;   /* #B45309 */
+  --yellow-500: 180 83 9;
+  --orange-400: 194 65 12;   /* #C2410C */
+  --orange-500: 194 65 12;
+  --rose-400: 190 18 60;    /* #BE123C */
+  --rose-500: 190 18 60;
+  --red-600: 220 38 38;
+  --purple-400: 109 40 217; /* #6D28D9 */
+  --purple-500: 109 40 217;
+  --purple-600: 109 40 217;
+}
+
+/* Force white text on primary/status colored buttons & elements in light mode */
+.bg-blue-600, .bg-blue-500, .bg-emerald-600, .bg-green-600, .bg-red-600, .bg-rose-500, .bg-rose-600, .bg-purple-600, .bg-purple-500, .bg-amber-500, .bg-slate-900, .bg-slate-950, button.bg-gradient-to-r, a.bg-gradient-to-r, .btn-gradient, [role="button"].bg-gradient-to-r {
+  --white-color: 255 255 255 !important;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--bg-app);
+  background-attachment: fixed;
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Smooth transitions for theme switching & hover elevations */
+body, aside, header, .glassmorphism, button, nav, span, h1, h2, h3, h4, h5, h6, p, table, th, td, input, select, textarea {
+  transition: background-color 300ms ease, border-color 300ms ease, color 300ms ease, box-shadow 300ms ease, transform 300ms ease;
+}
+
+/* Glassmorphism styling class - Upgraded to premium elevation in Light Mode */
+.glassmorphism {
+  backdrop-filter: blur(20px);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+  border-radius: 18px !important;
+}
+
+.glassmorphism:hover {
+  border: 1px solid var(--border-color-hover);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.light .glassmorphism {
+  background: #FFFFFF !important;
+  border: 1px solid #DCE7F3 !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08) !important;
+  border-radius: 18px !important;
+  backdrop-filter: none !important;
+}
+
+.light .glassmorphism:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12) !important;
+  border-color: #B9D1EB !important;
+}
+
+/* Light Mode specific typography overrides to force WCAG contrast */
+.light h1, .light .h1 {
+  color: #0F172A !important;
+  font-weight: 900 !important;
+}
+.light h2, .light .h2 {
+  color: #0F172A !important;
+  font-weight: 700 !important;
+}
+.light h3, .light .h3 {
+  color: #1E293B !important;
+  font-weight: 700 !important;
+}
+.light h4, .light .h4 {
+  color: #1E293B !important;
+  font-weight: 600 !important;
+}
+.light p {
+  color: #334155;
+}
+.light li {
+  color: #1E293B !important;
+}
+
+/* Direct Slate Utility Class overrides for Light Mode readability */
+.light .text-slate-950,
+.light .text-slate-900,
+.light .text-slate-800,
+.light .text-slate-700 {
+  color: #0F172A !important;
+}
+
+.light .text-slate-600 {
+  color: #334155 !important;
+}
+
+.light .text-slate-500,
+.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+.light .text-slate-300,
+.light .text-slate-200,
+.light .text-slate-100 {
+  color: #0F172A !important;
+}
+
+/* Contrast enhancement for status colors in Light Mode */
+.light .text-yellow-400,
+.light .text-yellow-500 {
+  color: #B45309 !important;
+}
+
+.light .text-orange-400,
+.light .text-orange-500 {
+  color: #C2410C !important;
+}
+
+.light .text-green-400,
+.light .text-green-500 {
+  color: #15803D !important;
+}
+
+.light .text-emerald-400,
+.light .text-emerald-500 {
+  color: #047857 !important;
+}
+
+.light .text-cyan-400,
+.light .text-cyan-500 {
+  color: #0369A1 !important;
+}
+
+.light .text-amber-400,
+.light .text-amber-500 {
+  color: #B45309 !important;
+}
+
+.light .text-rose-400,
+.light .text-rose-500 {
+  color: #BE123C !important;
+}
+
+
+
+/* Light Mode AI Hero Section Styling Overrides */
+.light div.relative.bg-gradient-to-r {
+  background: linear-gradient(90deg, rgba(6, 182, 212, 0.25) 0%, rgba(59, 130, 246, 0.25) 50%, rgba(168, 85, 247, 0.25) 100%) !important;
+  border-radius: 18px !important;
+  padding: 1px !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism {
+  background: linear-gradient(135deg, #F8FBFF 0%, #F3F8FF 50%, #F8FAFC 100%) !important;
+  padding: 36px !important;
+  position: relative;
+  border: none !important;
+}
+
+/* Light Mode AI Hero Summary Cards Overrides */
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div {
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03) !important;
+  border-radius: 12px !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-slate-500 {
+  color: #64748B !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-slate-800 {
+  color: #1E293B !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-cyan-600 {
+  color: #0891B2 !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-green-600,
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-green-500 {
+  color: #16A34A !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-rose-600,
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-rose-500 {
+  color: #DC2626 !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-5 div.grid-cols-2 > div span.text-yellow-600 {
+  color: #D97706 !important;
+}
+
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: rgba(37, 99, 235, 0.03);
+  pointer-events: none;
+}
+
+/* Light Mode AI Recommendation Card Overrides */
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-3 > div.border {
+  background: #ECFDF3 !important;
+  border: 1px solid #86EFAC !important;
+  border-radius: 18px !important;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.12) !important;
+  padding: 16px !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-3 > div.border span,
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-3 > div.border p {
+  color: #334155 !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-3 > div.border svg {
+  color: #16A34A !important;
+}
+
+.light div.relative.bg-gradient-to-r > div.glassmorphism div.lg\:col-span-3 > div.border span.font-bold {
+  color: #16A34A !important;
+}
+
+.light .home-hero-container {
+  background: 
+    /* Radial glow behind HIGDSS logo and title on the left */
+    radial-gradient(circle at 25% 35%, rgba(37, 99, 235, 0.08) 0%, transparent 45%),
+    /* Soft GIS contour / wave lines */
+    repeating-radial-gradient(circle at 50% 120%, transparent, transparent 15px, rgba(37, 99, 235, 0.01) 16px, rgba(37, 99, 235, 0.01) 17px, transparent 18px, transparent 35px),
+    repeating-radial-gradient(circle at 0% 0%, transparent, transparent 24px, rgba(14, 165, 233, 0.012) 25px, rgba(14, 165, 233, 0.012) 26px, transparent 27px, transparent 50px),
+    /* Faint network nodes */
+    radial-gradient(rgba(37, 99, 235, 0.03) 1px, transparent 1px),
+    /* Foundation gradient */
+    linear-gradient(135deg, #F0F5FC 0%, #F8FAFC 55%, #E5F0FC 100%) !important;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px, 100% 100% !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.02) !important;
+}
+
+/* Cybernetic/NASA mission control panel border-glow effects */
+.glow-primary {
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.25);
+}
+.light .glow-primary {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+.glow-success {
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.25);
+}
+.glow-danger {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.25);
+}
+.glow-warning {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.25);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(2, 8, 23, 0.5);
+}
+.light ::-webkit-scrollbar-track {
+  background: rgba(247, 250, 252, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.1);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.light ::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.2);
+}
+
+/* Recharts Global Theme Customizations */
+.recharts-default-tooltip {
+  background-color: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--shadow-card) !important;
+  border-radius: 8px !important;
+}
+
+.recharts-tooltip-label {
+  color: var(--text-secondary) !important;
+  font-weight: bold;
+}
+
+.recharts-tooltip-item {
+  color: var(--text-primary) !important;
+}
+
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: var(--border-color) !important;
+  stroke-opacity: 0.8;
+}
+
+/* Scientific Table Enhancements in Light Theme */
+.light table {
+  background-color: #FFFFFF;
+}
+
+.light tr:nth-child(even) {
+  background-color: #F3F6FA; /* Alternating row colors */
+}
+
+.light tr:hover {
+  background-color: #EAF2FF !important; /* Row hover effects */
+}
+
+.light th {
+  background-color: #EAF2FF; /* Blue headers */
+  color: #2563EB !important; /* Primary blue text */
+  border-bottom: 2px solid #E2E8F0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.light td {
+  border-bottom: 1px solid #E2E8F0;
+  color: #334155;
+}
+
+/* Micro-animations & Particles */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 0.9; }
+  50% { opacity: 0.5; }
+}
+
+.pulse-glow {
+  animation: pulse-subtle 2s infinite ease-in-out;
+}
+
+@keyframes loginParticle {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.15; }
+  50% { transform: translateY(-40px) scale(1.4); opacity: 0.45; }
+}
+
+/* Leaflet map overrides */
+.leaflet-container {
+  background: var(--bg-app) !important;
+  border-radius: 8px;
+}
+.leaflet-bar {
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--shadow-card) !important;
+}
+.leaflet-bar a {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+.leaflet-bar a:hover {
+  background-color: var(--bg-nav-hover) !important;
+}
+
+/* 3D Digital Twin Model showcase animations */
+@keyframes model3dFloat {
+  0%, 100% {
+    transform: rotateY(-12deg) rotateX(6deg) translateY(0px);
+  }
+  25% {
+    transform: rotateY(-8deg) rotateX(4deg) translateY(-10px);
+  }
+  50% {
+    transform: rotateY(-14deg) rotateX(8deg) translateY(-18px);
+  }
+  75% {
+    transform: rotateY(-10deg) rotateX(5deg) translateY(-8px);
+  }
+}
+
+@keyframes badgeFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Breathing animation for the water drop */
+@keyframes breathing-drop {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 4px 15px rgba(37, 99, 235, 0.4)) brightness(1);
+  }
+  50% {
+    transform: scale(1.05);
+    filter: drop-shadow(0 10px 30px rgba(37, 99, 235, 0.6)) brightness(1.15);
+  }
+}
+.animate-breathing-drop {
+  animation: breathing-drop 4s ease-in-out infinite;
+}
+
+/* Autofill overrides for Light Mode */
+.light input:-webkit-autofill,
+.light input:-webkit-autofill:hover, 
+.light input:-webkit-autofill:focus, 
+.light input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 100px #ffffff inset !important;
+  -webkit-text-fill-color: #0F172A !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ============================================================
+   ULTRA-PREMIUM LANDING PAGE STYLES
+   ============================================================ */
+
+/* Landing page background */
+.landing-bg {
+  background: radial-gradient(ellipse at 20% 50%, rgba(0, 100, 255, 0.08) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 20%, rgba(0, 180, 255, 0.05) 0%, transparent 40%),
+              radial-gradient(ellipse at 50% 100%, rgba(0, 60, 180, 0.06) 0%, transparent 50%),
+              #020817;
+}
+
+.light .landing-bg {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 40%, #f5f7ff 100%);
+}
+
+/* Glassmorphism for landing cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 60px rgba(0, 100, 255, 0.15), 0 0 40px rgba(0, 150, 255, 0.08);
+}
+
+.light .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(220, 231, 243, 0.8);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+.light .glass-card:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(37, 99, 235, 0.3);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.1);
+}
+
+/* Landing navbar glassmorphism */
+.landing-nav {
+  background: rgba(2, 8, 23, 0.6);
+  backdrop-filter: blur(24px) saturate(1.5);
+  -webkit-backdrop-filter: blur(24px) saturate(1.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.light .landing-nav {
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid rgba(220, 231, 243, 0.8);
+}
+
+/* Gradient text for headlines */
+.gradient-text {
+  background: linear-gradient(135deg, #ffffff 0%, #60a5fa 40%, #06b6d4 70%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.light .gradient-text {
+  background: linear-gradient(135deg, #0f172a 0%, #1e40af 40%, #0369a1 70%, #0e7490 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow button */
+.glow-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.glow-btn::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(135deg, #2563eb, #06b6d4, #2563eb);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glow-btn:hover::before {
+  opacity: 1;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.4), 0 0 60px rgba(6, 182, 212, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Floating card animation */
+@keyframes float-card {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-12px) rotate(0.5deg); }
+  50% { transform: translateY(-6px) rotate(-0.3deg); }
+  75% { transform: translateY(-14px) rotate(0.2deg); }
+}
+
+@keyframes float-card-alt {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-10px) rotate(-0.5deg); }
+  66% { transform: translateY(-16px) rotate(0.3deg); }
+}
+
+@keyframes float-card-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Star twinkle animation */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+/* Aurora glow behind globe */
+@keyframes aurora-glow {
+  0%, 100% {
+    background-position: 0% 50%;
+    opacity: 0.4;
+  }
+  25% { opacity: 0.6; }
+  50% {
+    background-position: 100% 50%;
+    opacity: 0.5;
+  }
+  75% { opacity: 0.7; }
+}
+
+.aurora-bg {
+  background: linear-gradient(135deg, 
+    rgba(0, 60, 180, 0.15),
+    rgba(0, 150, 255, 0.1),
+    rgba(0, 200, 255, 0.08),
+    rgba(0, 100, 255, 0.12)
+  );
+  background-size: 400% 400%;
+  animation: aurora-glow 8s ease-in-out infinite;
+}
+
+/* Neural network pulse */
+@keyframes neural-pulse {
+  0%, 100% { opacity: 0.1; stroke-dashoffset: 100; }
+  50% { opacity: 0.6; stroke-dashoffset: 0; }
+}
+
+@keyframes data-flow {
+  0% { stroke-dashoffset: 20; }
+  100% { stroke-dashoffset: 0; }
+}
+
+/* Orbital ring rotation */
+@keyframes orbit-ring-1 {
+  from { transform: rotateX(60deg) rotateZ(0deg); }
+  to { transform: rotateX(60deg) rotateZ(360deg); }
+}
+
+@keyframes orbit-ring-2 {
+  from { transform: rotateX(75deg) rotateY(45deg) rotateZ(0deg); }
+  to { transform: rotateX(75deg) rotateY(45deg) rotateZ(360deg); }
+}
+
+@keyframes orbit-ring-3 {
+  from { transform: rotateX(45deg) rotateY(-30deg) rotateZ(0deg); }
+  to { transform: rotateX(45deg) rotateY(-30deg) rotateZ(360deg); }
+}
+
+/* Satellite orbit */
+@keyframes satellite-orbit {
+  from { transform: rotate(0deg) translateX(180px) rotate(0deg); }
+  to { transform: rotate(360deg) translateX(180px) rotate(-360deg); }
+}
+
+/* Scroll fade-in animation */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Smooth slide up for sequential cards */
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-left {
+  animation: fade-in-left 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-right {
+  animation: fade-in-right 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-scale {
+  animation: fade-in-scale 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  opacity: 0;
+}
+
+/* Pulsing dot indicator */
+@keyframes pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+}
+
+.pulse-dot {
+  animation: pulse-dot 2s infinite ease-in-out;
+}
+
+/* Glow border animation */
+@keyframes glow-border {
+  0%, 100% { border-color: rgba(37, 99, 235, 0.2); box-shadow: 0 0 15px rgba(37, 99, 235, 0.1); }
+  50% { border-color: rgba(6, 182, 212, 0.4); box-shadow: 0 0 30px rgba(6, 182, 212, 0.15); }
+}
+
+/* Chart draw animation */
+@keyframes chart-draw {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Count-up number glow */
+@keyframes number-glow {
+  0%, 100% { text-shadow: 0 0 10px rgba(59, 130, 246, 0.3); }
+  50% { text-shadow: 0 0 20px rgba(59, 130, 246, 0.6), 0 0 40px rgba(6, 182, 212, 0.3); }
+}
+
+/* Partner logo orbit */
+@keyframes partner-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes partner-orbit-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+/* Water ripple effect */
+@keyframes water-ripple {
+  0% { transform: scale(0.8); opacity: 0.6; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+/* Blue volumetric light beam */
+@keyframes volumetric-beam {
+  0%, 100% { opacity: 0.03; transform: scaleY(1); }
+  50% { opacity: 0.08; transform: scaleY(1.1); }
+}
+
+/* Smooth icon float */
+@keyframes icon-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+.animate-icon-float {
+  animation: icon-float 3s ease-in-out infinite;
+}
+
+/* Dashboard preview card animations */
+@keyframes dashboard-fade-in {
+  0% { opacity: 0; transform: translateY(20px) scale(0.95); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Map pulse animation */
+@keyframes map-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(59, 130, 246, 0); }
+}
+
+/* Theme toggle animation */
+.theme-toggle-track {
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.theme-toggle-thumb {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section reveal on scroll */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .aurora-bg {
+    animation: none;
+    opacity: 0.3;
+  }
+
+  .glass-card:hover {
+    transform: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Landing page specific overrides - prevent theme inversion issues */
+.landing-page .gradient-text {
+  color: transparent !important;
+}
+
+/* Responsive adjustments for landing */
+@media (max-width: 768px) {
+  .glass-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* Premium shimmer effect for CTA */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.shimmer-btn {
+  background-size: 200% auto;
+  background-image: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255,255,255,0.1) 25%, 
+    rgba(255,255,255,0.2) 50%, 
+    rgba(255,255,255,0.1) 75%, 
+    transparent 100%
+  );
+  animation: shimmer 3s linear infinite;
+}
+
+/* Dynamic flow particles for Digital Twin and AI Workflows */
+@keyframes flow-particle {
+  0% {
+    left: 0%;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+.animate-flow-particle {
+  animation: flow-particle 4s linear infinite;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   COMPREHENSIVE LIGHT THEME ACCESSIBILITY & VISIBILITY OVERRIDES
+   Ensures 100% visibility for all boxes, cards, sub-panels, text, and badges
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* 1. Sub-boxes, Inner Cards & Grid Panels in Light Mode */
+.light .bg-white\/5,
+.light .bg-white\/10,
+.light .bg-white\/15,
+.light .bg-white\/\[0\.01\],
+.light .bg-white\/\[0\.02\],
+.light .bg-white\/\[0\.03\],
+.light .bg-white\/\[0\.04\],
+.light .bg-white\/\[0\.05\],
+.light .bg-white\/\[0\.08\],
+.light .bg-slate-900\/10,
+.light .bg-slate-900\/20,
+.light .bg-slate-900\/30,
+.light .bg-slate-900\/40,
+.light .bg-slate-900\/50,
+.light .bg-slate-900\/60,
+.light .bg-slate-900\/80,
+.light .bg-slate-900\/90,
+.light .bg-slate-950\/10,
+.light .bg-slate-950\/20,
+.light .bg-slate-950\/30,
+.light .bg-slate-950\/40,
+.light .bg-slate-950\/50,
+.light .bg-slate-950\/60,
+.light .bg-slate-950\/70,
+.light .bg-slate-950\/80,
+.light .bg-slate-950\/90,
+.light .bg-slate-950\/95,
+.light .bg-slate-800\/20,
+.light .bg-slate-800\/40,
+.light .bg-slate-800\/50,
+.light .bg-slate-800\/60,
+.light .bg-\[\#020817\],
+.light .bg-\[\#041C34\],
+.light .bg-\[\#031525\],
+.light .bg-slate-900,
+.light .bg-slate-950,
+.light .bg-slate-800,
+.light [class*="from-slate-950"],
+.light [class*="from-slate-900"] {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border-color: #E2E8F0 !important;
+}
+
+/* Location Search Popup Dropdown Overrides in Light Mode */
+.light .city-search-dropdown,
+html.light .city-search-dropdown,
+body.light .city-search-dropdown {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.light .city-search-dropdown button,
+html.light .city-search-dropdown button,
+body.light .city-search-dropdown button {
+  color: #0F172A !important;
+  border-bottom-color: #F1F5F9 !important;
+}
+
+.light .city-search-dropdown button:hover,
+html.light .city-search-dropdown button:hover,
+body.light .city-search-dropdown button:hover {
+  background-color: #EFF6FF !important;
+  color: #1D4ED8 !important;
+}
+
+.light .city-search-dropdown span.text-slate-400,
+.light .city-search-dropdown span.text-slate-500,
+.light .city-search-dropdown .text-slate-400,
+.light .city-search-dropdown .text-slate-500 {
+  color: #64748B !important;
+}
+
+.light .city-search-dropdown span.text-slate-100,
+.light .city-search-dropdown span.text-slate-200,
+.light .city-search-dropdown .text-slate-100,
+.light .city-search-dropdown .text-slate-200 {
+  color: #0F172A !important;
+  font-weight: 700 !important;
+}
+
+/* Card Headers in Light Mode */
+.light [class*="bg-slate-950\/80"],
+.light [class*="bg-slate-100\/90"],
+.light [class*="bg-slate-950\/90"] {
+  background-color: #F1F5F9 !important;
+  border-color: #E2E8F0 !important;
+}
+
+/* 2. Light Theme Borders Across Cards and Grid Dividers */
+.light .border-white\/5,
+.light .border-white\/10,
+.light .border-white\/15,
+.light .border-white\/20,
+.light .border-white\/\[0\.03\],
+.light .border-white\/\[0\.05\],
+.light .border-slate-800,
+.light .border-slate-800\/40,
+.light .border-slate-800\/60,
+.light .border-slate-800\/80,
+.light .border-slate-700,
+.light .divide-white\/5 > :not([hidden]) ~ :not([hidden]),
+.light .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E2E8F0 !important;
+}
+
+/* 3. Text Visibility in Light Mode (Headings, Paragraphs, Cards & Badges) */
+.light .text-white,
+.light [class*="text-white"],
+.light [class*="text-slate-100"],
+.light [class*="text-slate-200"],
+.light [class*="text-slate-300"],
+.light [class*="text-slate-400"],
+.light [class*="text-slate-500"],
+.light [class*="dark:text-white"],
+.light [class*="dark:text-slate-100"],
+.light [class*="dark:text-slate-200"],
+.light [class*="dark:text-slate-300"] {
+  color: #0F172A !important;
+}
+
+/* SVG Text, Axes & Grid Lines in Gauges & Recharts Charts in Light mode */
+.light svg text,
+.light .recharts-text,
+.light .recharts-cartesian-axis-tick text {
+  fill: #1E293B !important;
+  color: #1E293B !important;
+}
+
+.light .recharts-cartesian-grid line,
+.light .recharts-cartesian-grid-horizontal line,
+.light .recharts-cartesian-grid-vertical line {
+  stroke: #E2E8F0 !important;
+  stroke-opacity: 1 !important;
+}
+
+.light .recharts-cartesian-axis-line,
+.light .recharts-cartesian-axis-tick-line {
+  stroke: #CBD5E1 !important;
+}
+
+.light .recharts-legend-item-text {
+  color: #1E293B !important;
+}
+
+.light .recharts-default-tooltip,
+.light .recharts-tooltip-wrapper > div {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.light .recharts-reference-line line {
+  stroke: #94A3B8 !important;
+}
+
+/* 4. Small Label Text Visibility (9px - 11px uppercase labels & metrics) */
+.light .text-\[8px\],
+.light .text-\[9px\],
+.light .text-\[10px\],
+.light .text-\[11px\],
+.light .text-xs {
+  color: #1E293B;
+}
+
+.light .text-\[8px\].uppercase,
+.light .text-\[9px\].uppercase,
+.light .text-\[10px\].uppercase,
+.light .text-\[11px\].uppercase {
+  color: #0F172A !important;
+  font-weight: 800 !important;
+}
+
+/* 5. Solid Dark Filled Buttons & Badges Keep White Text */
+.light .bg-blue-600,
+.light .bg-blue-500,
+.light .bg-cyan-500,
+.light .bg-emerald-600,
+.light .bg-green-600,
+.light .bg-red-600,
+.light .bg-rose-600,
+.light .bg-rose-500,
+.light .bg-purple-600,
+.light .bg-indigo-600,
+.light button.bg-cyan-500,
+.light button.bg-blue-600,
+.light button.bg-emerald-600,
+.light button.bg-red-600,
+.light button.bg-gradient-to-r,
+.light a.bg-gradient-to-r,
+.light .btn-primary {
+  --white-color: 255 255 255 !important;
+}
+
+.light .bg-blue-600 *,
+.light .bg-blue-500 *,
+.light .bg-cyan-500 *,
+.light .bg-emerald-600 *,
+.light .bg-green-600 *,
+.light .bg-red-600 *,
+.light .bg-rose-600 *,
+.light .bg-rose-500 *,
+.light .bg-purple-600 *,
+.light .bg-indigo-600 *,
+.light button.bg-cyan-500 *,
+.light button.bg-blue-600 *,
+.light button.bg-emerald-600 *,
+.light button.bg-gradient-to-r *,
+.light a.bg-gradient-to-r * {
+  color: #FFFFFF !important;
+}
+
+/* 6. Form Inputs & Selects in Light Mode */
+.light select,
+.light input[type="text"],
+.light input[type="search"],
+.light input[type="number"],
+.light textarea {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+
+.light select option {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════ */
+/* FOOTER CENTRALIZED THEME SYSTEM (LIGHT & DARK MODE)                             */
+/* ═══════════════════════════════════════════════════════════════════════════════ */
+
+footer {
+  background-color: var(--footer-background);
+  color: var(--footer-text);
+  border-top-color: var(--footer-border);
+}
+
+.footer-link-item {
+  color: var(--footer-link) !important;
+  transition: color 200ms ease;
+}
+.footer-link-item:hover {
+  color: var(--footer-link-hover) !important;
+}
+
+.footer-social-item {
+  color: var(--footer-social) !important;
+  transition: color 300ms ease;
+}
+.footer-social-item:hover {
+  color: var(--footer-social-hover) !important;
+}
+.footer-social-item:hover span,
+.footer-social-item:hover svg {
+  color: var(--footer-social-hover) !important;
+}
+
+.footer-powered-item {
+  color: var(--footer-text) !important;
+  transition: color 200ms ease;
+}
+.footer-powered-item:hover {
+  color: var(--footer-link-hover) !important;
+}
+
+footer input::placeholder {
+  color: var(--footer-secondary-text) !important;
+}
+

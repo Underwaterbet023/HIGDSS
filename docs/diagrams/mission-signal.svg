@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" height="280">
+  <defs>
+    <linearGradient id="signal-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F1E" />
+      <stop offset="50%" stop-color="#0B1528" />
+      <stop offset="100%" stop-color="#040814" />
+    </linearGradient>
+    <radialGradient id="signal-glow" cx="15%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="signal-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(56, 189, 248, 0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="1000" height="280" rx="16" fill="url(#signal-bg)" stroke="rgba(56, 189, 248, 0.25)" stroke-width="1.5" />
+  <rect width="1000" height="280" rx="16" fill="url(#signal-grid)" />
+  <rect width="1000" height="280" rx="16" fill="url(#signal-glow)" />
+
+  <!-- Header -->
+  <circle cx="35" cy="35" r="5" fill="#22C55E" />
+  <circle cx="35" cy="35" r="9" fill="#22C55E" opacity="0.3" />
+  <text x="52" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.5">HYDROLOGICAL INTELLIGENCE SIGNAL • EMPIRICAL BENCHMARK</text>
+  <rect x="850" y="24" width="115" height="24" rx="12" fill="#22C55E" fill-opacity="0.15" stroke="#22C55E" stroke-opacity="0.4" stroke-width="1" />
+  <text x="907" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#4ADE80" text-anchor="middle">● VALIDATED</text>
+
+  <!-- Big Hero Numbers -->
+  <!-- Stat 1: NSE -->
+  <g transform="translate(45, 75)">
+    <rect width="210" height="175" rx="12" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1" />
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="0.5">NASH-SUTCLIFFE EFFICIENCY</text>
+    <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF">0.9994</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#4ADE80">↑ 99.94% Model Skill</text>
+    <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">XGBoost vs in-situ piezometers</text>
+  </g>
+
+  <!-- Stat 2: RMSE -->
+  <g transform="translate(280, 75)">
+    <rect width="210" height="175" rx="12" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(168, 85, 247, 0.3)" stroke-width="1" />
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#C084FC" letter-spacing="0.5">ROOT MEAN SQUARE ERROR</text>
+    <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF">0.072m</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#38BDF8">MAE: 0.058m bgl</text>
+    <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">Sub-decimeter depth precision</text>
+  </g>
+
+  <!-- Stat 3: R2 -->
+  <g transform="translate(515, 75)">
+    <rect width="210" height="175" rx="12" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(52, 211, 153, 0.3)" stroke-width="1" />
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#34D399" letter-spacing="0.5">COEFFICIENT OF DET. (R²)</text>
+    <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF">0.9994</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#4ADE80">KGE: 0.9956</text>
+    <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">Variance explained by predictors</text>
+  </g>
+
+  <!-- Stat 4: Inference Speed & Catchments -->
+  <g transform="translate(750, 75)">
+    <rect width="205" height="175" rx="12" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(249, 115, 22, 0.3)" stroke-width="1" />
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#FB923C" letter-spacing="0.5">INFERENCE THROUGHPUT</text>
+    <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="900" fill="#FFFFFF">105,501</text>
+    <text x="20" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#FB923C">preds / sec</text>
+    <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#94A3B8">12-Level HydroBASINS cache</text>
+  </g>
+</svg>

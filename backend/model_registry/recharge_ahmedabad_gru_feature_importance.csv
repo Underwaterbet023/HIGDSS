@@ -1,0 +1,10 @@
+Feature,Importance
+soil_moisture,0.49484
+rainfall,0.28355
+solar_radiation,0.08334
+recharge_lag_1,0.07625
+humidity,0.03588
+temperature,0.01543
+ndvi,0.01072
+recharge_lag_2,0.0
+recharge_lag_7,0.0

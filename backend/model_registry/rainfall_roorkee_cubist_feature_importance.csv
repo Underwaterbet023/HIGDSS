@@ -1,0 +1,7 @@
+Feature,Importance
+soil_moisture,0.76832
+ndvi,0.11307
+humidity,0.04332
+solar_radiation,0.03079
+temperature,0.03051
+wind_speed,0.014

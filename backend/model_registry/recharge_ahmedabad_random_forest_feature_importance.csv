@@ -1,0 +1,7 @@
+Feature,Importance
+rainfall,0.66361
+ndvi,0.20446
+soil_moisture,0.11734
+solar_radiation,0.00645
+temperature,0.00483
+humidity,0.00331

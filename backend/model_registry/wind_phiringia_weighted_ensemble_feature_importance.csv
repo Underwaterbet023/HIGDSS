@@ -1,0 +1,8 @@
+Feature,Importance
+temperature,0.78056
+wind_speed_lag_7,0.08125
+wind_speed_lag_1,0.05223
+solar_radiation,0.03209
+humidity,0.03188
+wind_speed_lag_2,0.02198
+rainfall,0.0

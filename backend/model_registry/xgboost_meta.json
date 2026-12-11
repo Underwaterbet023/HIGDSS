@@ -1,0 +1,51 @@
+{
+  "model_name": "XGBoost",
+  "trained_at": "2026-06-26T12:01:13.416910",
+  "features": [
+    "rainfall",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "ndvi",
+    "recharge",
+    "aquifer_health",
+    "latitude",
+    "longitude",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "season",
+    "rain_soil_interaction",
+    "temp_humidity_ratio",
+    "aridity_index"
+  ],
+  "total_records": 1080,
+  "train_size": 864,
+  "test_size": 216,
+  "metrics": {
+    "r2": 0.9994,
+    "rmse": 0.072,
+    "mae": 0.0585,
+    "mape": 0.44,
+    "nse": 0.9994,
+    "train_r2": 0.9999
+  },
+  "feature_importance": {
+    "elevation": 30.74,
+    "month_sin": 21.07,
+    "longitude": 17.14,
+    "latitude": 17.02,
+    "month_cos": 6.3,
+    "rainfall": 3.81,
+    "season": 1.5,
+    "aridity_index": 1.18,
+    "temperature": 0.41,
+    "soil_moisture": 0.4,
+    "ndvi": 0.4,
+    "temp_humidity_ratio": 0.02,
+    "recharge": 0.01,
+    "aquifer_health": 0.01,
+    "humidity": 0.0,
+    "rain_soil_interaction": 0.0
+  }
+}

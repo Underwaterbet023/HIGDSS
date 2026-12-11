@@ -1,0 +1,10 @@
+Feature,Importance
+soil_moisture,0.80439
+humidity,0.09778
+ndvi,0.05268
+temperature,0.02144
+wind_speed,0.00892
+rainfall_lag_7,0.0061
+rainfall_lag_1,0.00437
+solar_radiation,0.00335
+rainfall_lag_2,0.00098

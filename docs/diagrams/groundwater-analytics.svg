@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="100%" height="370">
+  <defs>
+    <style>
+      @keyframes hydro-wave {
+        0%, 100% { d: path("M 70 180 Q 140 160 210 120 T 350 80 T 420 95"); }
+        50% { d: path("M 70 170 Q 140 145 210 130 T 350 70 T 420 85"); }
+      }
+      @keyframes forecast-dash {
+        from { stroke-dashoffset: 40; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes scanner-bar {
+        0% { transform: translateX(70px); opacity: 0; }
+        15% { opacity: 0.8; }
+        85% { opacity: 0.8; }
+        100% { transform: translateX(550px); opacity: 0; }
+      }
+      @keyframes point-pulse {
+        0%, 100% { r: 5px; opacity: 0.8; }
+        50% { r: 9px; opacity: 1; }
+      }
+      .anim-hydro { animation: hydro-wave 4s ease-in-out infinite; }
+      .anim-forecast { stroke-dasharray: 6, 4; animation: forecast-dash 1.5s linear infinite; }
+      .anim-scan { animation: scanner-bar 4s ease-in-out infinite; }
+      .anim-pulse-pt { animation: point-pulse 2s ease-in-out infinite; }
+    </style>
+    <linearGradient id="gw-bg-anim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08101E" />
+      <stop offset="100%" stop-color="#030713" />
+    </linearGradient>
+    <linearGradient id="area-cyan-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="370" rx="16" fill="url(#gw-bg-anim)" stroke="rgba(0, 229, 255, 0.3)" stroke-width="1.3" />
+
+  <text x="45" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.5">
+    REAL-TIME AQUIFER HEALTH &amp; HYDROGRAPH PREDICTION • LIVE SIMULATION SCANNER
+  </text>
+
+  <!-- Left Chart Box -->
+  <g transform="translate(45, 60)">
+    <rect width="600" height="275" rx="12" fill="#0C1527" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    
+    <!-- Grid Lines -->
+    <line x1="60" y1="40" x2="560" y2="40" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    <line x1="60" y1="90" x2="560" y2="90" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    <line x1="60" y1="140" x2="560" y2="140" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    <line x1="60" y1="190" x2="560" y2="190" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+    
+    <!-- Y-Axis Labels -->
+    <text x="50" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748B" text-anchor="end">12.0m</text>
+    <text x="50" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748B" text-anchor="end">10.0m</text>
+    <text x="50" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748B" text-anchor="end">8.0m</text>
+    <text x="50" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#64748B" text-anchor="end">6.0m</text>
+
+    <!-- Shaded Area Under Curve -->
+    <path d="M 70 180 Q 140 160 210 120 T 350 80 T 450 110 T 550 65 L 550 200 L 70 200 Z" fill="url(#area-cyan-glow)" />
+
+    <!-- Animated Scanning Radar Line -->
+    <line x1="0" y1="20" x2="0" y2="200" stroke="#00E5FF" stroke-width="1.5" opacity="0.6" class="anim-scan" />
+
+    <!-- Observed Curve (Solid Cyan Animated) -->
+    <path d="M 70 180 Q 140 160 210 120 T 350 80 T 420 95" fill="none" stroke="#00E5FF" stroke-width="3" class="anim-hydro" />
+
+    <!-- Forecast Curve (Dashed Violet Animated) -->
+    <path d="M 420 95 Q 470 120 550 65" fill="none" stroke="#C084FC" stroke-width="3" class="anim-forecast" />
+
+    <!-- Forecast Point Dots -->
+    <circle cx="420" cy="95" r="6" fill="#FFFFFF" stroke="#00E5FF" stroke-width="2.5" class="anim-pulse-pt" />
+    <circle cx="550" cy="65" r="6" fill="#FFFFFF" stroke="#C084FC" stroke-width="2.5" class="anim-pulse-pt" />
+
+    <!-- X-Axis Months -->
+    <text x="70" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Jan</text>
+    <text x="170" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Apr</text>
+    <text x="270" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Jul</text>
+    <text x="370" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Oct</text>
+    <text x="470" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#C084FC" text-anchor="middle">Forecast +1M</text>
+    <text x="550" y="225" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#C084FC" text-anchor="middle">+3M</text>
+
+    <!-- Legend -->
+    <line x1="70" y1="250" x2="95" y2="250" stroke="#00E5FF" stroke-width="3" />
+    <text x="105" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#F1F5F9">In-Situ Observed Head</text>
+    <line x1="260" y1="250" x2="285" y2="250" stroke="#C084FC" stroke-width="3" stroke-dasharray="4,3" />
+    <text x="295" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#F1F5F9">HIGDSS AI Prediction (P50)</text>
+  </g>
+
+  <!-- Right KPI Stat Stack -->
+  <g transform="translate(665, 60)">
+    <rect width="290" height="275" rx="12" fill="#0C1527" stroke="rgba(34,197,94,0.35)" stroke-width="1.2" />
+    
+    <!-- Aquifer Health Gauge -->
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#4ADE80" letter-spacing="1">AQUIFER HEALTH INDEX</text>
+    <text x="20" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="900" fill="#4ADE80">88.4 / 100</text>
+    <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8">STATUS: STABLE RECOVERY</text>
+
+    <line x1="20" y1="125" x2="270" y2="125" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+    <!-- Recharge & Storage Info -->
+    <text x="20" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Recharge Rate:</text>
+    <text x="270" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">+14.2 mm / mo</text>
+
+    <text x="20" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Storage Anomaly (ΔS):</text>
+    <text x="270" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">+1.84 cm eq.</text>
+
+    <text x="20" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">Darcy Hydraulic Flux:</text>
+    <text x="270" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">0.42 m/day</text>
+
+    <rect x="20" y="235" width="250" height="24" rx="6" fill="rgba(34, 197, 94, 0.15)" stroke="#22C55E" stroke-opacity="0.4" stroke-width="1" />
+    <text x="145" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#4ADE80" text-anchor="middle">✓ SAFE EXTRACTION THRESHOLD</text>
+  </g>
+</svg>
